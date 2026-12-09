@@ -13,11 +13,7 @@
 
 \graphicspath{{../../faces/}}
 
-\newcommand\citch[1]{
-  \plush{
-    \begin{textblock}{10}[0.5,0.5](8,8)%
-      \centering #1%
-    \end{textblock}}}
+\newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
 \newcommand\pitch[6]{
   \lnPitch{
@@ -55,7 +51,6 @@
 
 \citch{
   \pptTitle{\thetitle}{\thesubtitle}
-  \color{.}
   \par
   \theauthor
   \\
@@ -121,7 +116,6 @@
   }
 
 \citch{%
-  \color{.}
   \qrcode[height=12em]{https://t.me/yegor256news}
   \par
   \href{https://t.me/yegor256news}{@yegor256news}

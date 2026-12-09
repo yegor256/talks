@@ -17,12 +17,7 @@
 
 \renewcommand\emph[1]{\textcolor{myred}{#1}}
 
-\newcommand\citch[1]{
-  \plush{
-  \begin{textblock}{16}[0.5,0.5](8,8)%
-    \centering #1%
-  \end{textblock}
-  }}
+\newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
 \newcommand\pitch[6]{
   \lnPitch{

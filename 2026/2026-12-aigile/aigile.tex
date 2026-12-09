@@ -10,19 +10,25 @@
 \usepackage{tikz}
   \usetikzlibrary{shadows}
 
-\newcommand\citch[1]{
-  \plush{
-    \begin{textblock}{10}[0.5,0.5](8,8)%
-      \centering #1%
-    \end{textblock}}}
+\newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
 \graphicspath{{../../faces/}}
 
-\newcommand\opinion[4]{
+\newcounter{boom}
+\newcommand\boom[1]{%
+  \stepcounter{boom}%
+  \expandafter\boomat\expandafter{\theboom}{#1}}
+\newcommand\boomat[2]{%
+  \AddToHookNext{shipout/foreground}{%
+    \put(3\TPHorizModule,-3\TPVertModule){%
+      \makebox(0,0)[tl]{\rotatebox{5}{\color{.}\pptBanner[green]{\LARGE #1. #2}}}}}}
+
+\newcommand\opinion[5]{
   \lnPitch{
-    \pptQuote{#1.jpg}{#2}{#3}
+    \boom{#1}
+    \pptQuote{#2.jpg}{#3}{#4}
     \par
-    {\color{gray}\scriptsize\url{#4}}}}
+    {\color{gray}\scriptsize\url{#5}}}}
 
 \RemoveFromHook{enddocument}[notes]
 
@@ -38,7 +44,6 @@
 
 \citch{
   \pptTitle{\thetitle}{\thesubtitle}
-  \color{.}
   \par
   \theauthor
   \\
@@ -48,18 +53,21 @@
   }
 
 \opinion
+  {Bugs are cheap}
   {knuth}
   {I shall not be able to look at any error reports submitted after 25 November, 2026.}
   {Donald Knuth}
   {https://www-cs-faculty.stanford.edu/~knuth/moratorium.html}
 
 \opinion
+  {Code is cheap}
   {pike}
   {I will not review agentic code.}
   {Rob Pike, 11 Nov 2026}
   {https://go-review.googlesource.com/c/go/+/861463}
 
 \opinion
+  {Tests are cheap}
   {kim}
   {Why review 10 KLOC of AI-generated unit tests, if you can ask question
     in natural language and audit concise PBT summaries with statistical confidence?}
@@ -69,6 +77,7 @@
   {https://www.youtube.com/watch?v=T6sKjikHmts}
 
 \opinion
+  {Wheels are cheap}
   {venturi}
   {I used to install first and write only when no package fit.
     Now I write first for anything that fits in a paragraph.}
@@ -79,25 +88,30 @@
     Reinventing the wheel is cheap now}
   {https://gabrieleventuri.eu/blog/reinvent-the-wheel}
 
+\opinion
+  {Builds are cheap}
+  {hagemann}
+  {Ninety-nine agents stop being responsible for the build ---
+    one agent becomes responsible for nothing else.}
+  {Stephan Hagemann
+    \newline
+    1 October 2026
+    \newline
+    We’ve overloaded CI}
+  {https://stephanhagemann.com/posts/2026-10-01-14-05-00-weve-overloaded-ci/}
+
+\citch{
+  \pptPic{.5}{rup.jpg}
+  \par
+  Rational Unified Process (RUP) + AI Loops
+  }
+
 
 % We get faster every day
 
 % prompts -> loops -> graphs
 
-% Review PR
-% Fix a bug
-% File a bug report
-% Fix CI checks in PR
-% Fix broken master
-
-
-
-% \lnPitch{
-%   We are
-%   }
-
 \citch{
-  \color{.}
   \qrcode[height=12em]{https://t.me/yegor256news}
   \par
   \href{https://t.me/yegor256news}{@yegor256news}
