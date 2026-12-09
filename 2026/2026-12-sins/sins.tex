@@ -1,0 +1,134 @@
+% SPDX-FileCopyrightText: Copyright (c) 2023 Yegor Bugayenko
+% SPDX-License-Identifier: MIT
+
+\documentclass{article}
+\usepackage[nominutes,template,scheme=dark]{ppt-slides}
+\usepackage[static]{clicks}
+\usepackage[synonym=hs,colored,color=orange]{handstroke}
+\usepackage{../../lecture-notes/notes}
+\usepackage{svg}
+\usepackage{tikz}
+  \usetikzlibrary{shadows}
+
+\newcommand\citch[1]{\plush{\pptPunch{#1}}}
+
+\graphicspath{{../../faces/}}
+
+\newcounter{boom}
+\newcommand\boom[1]{%
+  \stepcounter{boom}%
+  \expandafter\boomat\expandafter{\theboom}{#1}}
+\newcommand\boomat[2]{%
+  \AddToHookNext{shipout/foreground}{%
+    \put(3\TPHorizModule,-3\TPVertModule){%
+      \makebox(0,0)[tl]{\rotatebox{5}{\color{.}\pptBanner[green]{\LARGE #1. #2}}}}}}
+
+\newcommand\opinion[5]{
+  \lnPitch{
+    \boom{#1}
+    \pptQuote{#2.jpg}{#3}{#4}
+    \par
+    {\color{gray}\scriptsize\url{#5}}}}
+
+\RemoveFromHook{enddocument}[notes]
+
+\begin{document}
+
+\newcommand*{\thedate}{December 18th, 2026}
+\newcommand*{\thetitle}{Aigile}
+\newcommand*{\thesubtitle}{How to get faster and remain sane}
+\newcommand*{\theauthor}{Yegor Bugayenko}
+
+\pptLeft{Sber \quad \thedate}
+\pptRight{@yegor256}
+
+\citch{
+  \pptTitle{\thetitle}{\thesubtitle}
+  \par
+  \theauthor
+  \\
+  Sber @ Moscow
+  \\
+  \thedate
+  }
+
+\citch{
+  \includegraphics[width=0.75\linewidth]{table5.jpg}
+  \par
+  {\color{gray}\scriptsize
+    Romain Robbes et al.,
+    \href{https://arxiv.org/abs/2601.18341}{Agentic Much? Adoption of Coding Agents on GitHub},
+    arXiv:2601.18341, 2026}
+  }
+
+\opinion
+  {Bugs are cheap}
+  {knuth}
+  {I shall not be able to look at any error reports submitted after 25 November, 2026.}
+  {Donald Knuth}
+  {https://www-cs-faculty.stanford.edu/~knuth/moratorium.html}
+
+\opinion
+  {Code is cheap}
+  {pike}
+  {I will not review agentic code.}
+  {Rob Pike, 11 Nov 2026}
+  {https://go-review.googlesource.com/c/go/+/861463}
+
+\opinion
+  {Tests are cheap}
+  {kim}
+  {Why review 10 KLOC of AI-generated unit tests, if you can ask question
+    in natural language and audit concise PBT summaries with statistical confidence?}
+  {Miryung Kim, 31 Jul 2026
+    \newline
+    PLDI Keynote}
+  {https://www.youtube.com/watch?v=T6sKjikHmts}
+
+\opinion
+  {Wheels are cheap}
+  {venturi}
+  {I used to install first and write only when no package fit.
+    Now I write first for anything that fits in a paragraph.}
+  {Gabriele Venturi
+    \newline
+    17 Oct 2026
+    \newline
+    Reinventing the wheel is cheap now}
+  {https://gabrieleventuri.eu/blog/reinvent-the-wheel}
+
+\opinion
+  {Builds are cheap}
+  {hagemann}
+  {Ninety-nine agents stop being responsible for the build ---
+    one agent becomes responsible for nothing else.}
+  {Stephan Hagemann
+    \newline
+    1 Oct 2026
+    \newline
+    We’ve overloaded CI}
+  {https://stephanhagemann.com/posts/2026-10-01-14-05-00-weve-overloaded-ci/}
+
+\citch{
+  \pptPic{.5}{rup.jpg}
+  \par
+  Rational Unified Process (RUP)
+  }
+
+\citch{
+  \pptPic{.5}{rita.jpg}
+  \par
+  \textit{PMP Exam Prep} by Rita Mulcahy, page 287
+  }
+
+% We get faster every day
+
+% prompts -> loops -> graphs
+
+\citch{
+  \qrcode[height=12em]{https://t.me/yegor256news}
+  \par
+  \href{https://t.me/yegor256news}{@yegor256news}
+  }
+
+\end{document}
