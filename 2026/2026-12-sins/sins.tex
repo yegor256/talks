@@ -10,10 +10,12 @@
 \usepackage{tikz}
   \usetikzlibrary{shadows}
 
+\setquotestyle{english}
+
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
 \newcommand\saidby[4]{%
-  {\color{gray}\scriptsize #1, #2\\ #3, {\color{orange}#4}}}
+  {\color{gray}\scriptsize #1, #2\newline #3, {\color{orange}#4}}}
 
 \newcommand\contrast[8]{%
   \citch{%
@@ -76,18 +78,17 @@
   \thedate
   }
 
-\citch{
-  “The three great virtues of a programmer:
-  laziness, impatience, and hubris.”
-  \par
-  \saidby{Larry Wall}{creator of Perl}{\textit{Programming Perl}}{1991}
-  }
+\lnPitch{
+  \pptQuote
+    {larry-wall.jpg}
+    {The three great virtues of a programmer: laziness, impatience, and hubris.}
+    {\saidby{Larry Wall}{creator of Perl}{\textit{Programming Perl}}{1991}}}
 
-\citch{
-  “A wealth of information creates a poverty of attention.”
-  \par
-  \saidby{Herbert Simon}{Nobel and Turing Award laureate}{\textit{Designing Organizations for an Information-Rich World}}{1971}
-  }
+\lnPitch{
+  \pptQuote
+    {herbert-simon.jpg}
+    {A wealth of information creates a poverty of attention.}
+    {\saidby{Herbert Simon}{Nobel and Turing Award laureate}{\textit{Designing Organizations for an Information-Rich World}}{1971}}}
 
 % deliberation -> hesitation (обдуманность -> нерешительность):
 % Before: we designed carefully before writing a single line, because code was expensive to write and to throw away.
