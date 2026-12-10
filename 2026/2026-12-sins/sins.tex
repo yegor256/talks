@@ -38,6 +38,21 @@
       \end{minipage}
     \end{minipage}}}
 
+\newcommand\chart[3]{%
+  \citch{%
+    \begin{minipage}{.9\linewidth}
+      \begin{minipage}{.55\linewidth}
+        \includegraphics[width=\linewidth,height=.45\paperheight,keepaspectratio]{#1}
+      \end{minipage}%
+      \hfill
+      \begin{minipage}{.4\linewidth}
+        \raggedright
+        {\Large #2}
+        \par\vspace{1em}
+        #3
+      \end{minipage}
+    \end{minipage}}}
+
 \graphicspath{{../../faces/}}
 
 \RemoveFromHook{enddocument}[notes]
@@ -105,12 +120,15 @@
     {Writing code is \hs{cheap now}.}
     {\saidby{Simon Willison}{co-creator of Django}{\textit{Agentic Engineering Patterns}}{2026}}}
 
-\citch{%
-  {\Large 3.5$\times$ more code per developer in \hs{one year}}
-  \par\vspace{1em}
-  \includegraphics[width=.45\linewidth]{greptile-output.jpg}
-  \par\vspace{1em}
-  \saidby{Greptile}{maker of an AI code reviewer}{\textit{The State of AI Coding: Q2 2026}, Chart~1.2}{2026}}
+\chart
+  {greptile-output.jpg}
+  {3.5$\times$ more code per developer in \hs{one year}}
+  {\saidby{Greptile}{maker of an AI code reviewer}{\textit{The State of AI Coding: Q2 2026}, Chart~1.2}{2026}}
+
+\chart
+  {a16z-llmflation.jpg}
+  {1000$\times$ cheaper tokens in \hs{three years}}
+  {\saidby{Guido Appenzeller}{partner at Andreessen Horowitz}{\textit{Welcome to LLMflation}}{2024}}
 
 % kindness -> indulgence (доброта -> потакание):
 % Before: when a programmer wrote something, we treated it with respect.
