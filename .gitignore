@@ -19,6 +19,7 @@
 *.run.xml
 *.toc
 *.xcp
+*.xdv
 *.bbl-SAVE-ERROR
 *.bcf-SAVE-ERROR
 .DS_Store
