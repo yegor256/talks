@@ -15,28 +15,24 @@
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
 \newcommand\saidby[4]{%
-  {\color{gray}\scriptsize #1, #2\newline #3, {\color{orange}#4}}}
+  {\color{gray}\scriptsize #1, #2, #3, {\color{orange}#4}}}
 
-\newcommand\contrast[8]{%
+\newcommand\contrast[6]{%
   \citch{%
     \begin{tabular}{@{}c@{\quad}c@{\quad}c@{}}
       {\Large\color{green}#1} & {\Large$\rightarrow$} & {\Large\color{red}#3} \\
       {\small\color{gray}#2} & & {\small\color{gray}#4}
     \end{tabular}
     \par\vspace{2em}
-    \begin{minipage}{.8\linewidth}
-      \begin{minipage}[t]{.46\linewidth}
+    \begin{minipage}{.9\linewidth}
+      \begin{minipage}[t]{.48\linewidth}
         \raggedright\small
-        “#5”
-        \par\vspace{.5em}
-        #6
+        #5
       \end{minipage}%
       \hfill
-      \begin{minipage}[t]{.46\linewidth}
+      \begin{minipage}[t]{.48\linewidth}
         \raggedright\small
-        “#7”
-        \par\vspace{.5em}
-        #8
+        #6
       \end{minipage}
     \end{minipage}}}
 
@@ -98,10 +94,14 @@
 \contrast
   {Deliberation}{Обдуманность}
   {Hesitation}{Нерешительность}
-  {Talk is cheap. Show me the code.}
-  {\saidby{Linus Torvalds}{creator of Linux}{Linux kernel mailing list}{2000}}
-  {Writing code is cheap now.}
-  {\saidby{Simon Willison}{co-creator of Django}{\textit{Agentic Engineering Patterns}}{2026}}
+  {\pptQuote
+    {linus-torvalds.jpg}
+    {Talk is cheap. Show me the code.}
+    {\saidby{Linus Torvalds}{creator of Linux}{Linux kernel mailing list}{2000}}}
+  {\pptQuote
+    {simon-willison.jpg}
+    {Writing code is cheap now.}
+    {\saidby{Simon Willison}{co-creator of Django}{\textit{Agentic Engineering Patterns}}{2026}}}
 
 % kindness -> indulgence (доброта -> потакание):
 % Before: when a programmer wrote something, we treated it with respect.
@@ -113,10 +113,14 @@
 \contrast
   {Kindness}{Доброта}
   {Indulgence}{Потакание}
-  {Critique code instead of people — be kind to the coder, not to the code.}
-  {\saidby{Gerald Weinberg}{pioneer of software psychology}{\textit{Ten Commandments of Egoless Programming}, after his book}{1971}}
-  {All models tend to do better if you threaten them, like with physical violence.}
-  {\saidby{Sergey Brin}{co-founder of Google}{All-In Podcast, Live from Miami}{2025}}
+  {\pptQuote
+    {gerald-weinberg.jpg}
+    {Critique code instead of people — be kind to the coder, not to the code.}
+    {\saidby{Gerald Weinberg}{pioneer of software psychology}{\textit{Ten Commandments of Egoless Programming}, after his book}{1971}}}
+  {\pptQuote
+    {sergey-brin.jpg}
+    {All models tend to do better if you threaten them, like with physical violence.}
+    {\saidby{Sergey Brin}{co-founder of Google}{All-In Podcast, Live from Miami}{2025}}}
 
 % patience -> stubbornness (терпение -> упрямство), merged with thrift (бережливость):
 % Before: we spent hours debugging to find the root cause of a problem.
@@ -127,10 +131,14 @@
 \contrast
   {Patience}{Терпение}
   {Stubbornness}{Упрямство}
-  {They did it by making the single worst strategic mistake that any software company can make: they decided to rewrite the code from scratch.}
-  {\saidby{Joel Spolsky}{co-founder of Stack Overflow}{\textit{Things You Should Never Do, Part I}}{2000}}
-  {Sometimes the LLMs can't fix a bug so I just work around it or ask for random changes until it goes away.}
-  {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{2025}}
+  {\pptQuote
+    {joel-spolsky.jpg}
+    {They did it by making the single worst strategic mistake that any software company can make: they decided to rewrite the code from scratch.}
+    {\saidby{Joel Spolsky}{co-founder of Stack Overflow}{\textit{Things You Should Never Do, Part I}}{2000}}}
+  {\pptQuote
+    {andrej-karpathy.jpg}
+    {Sometimes the LLMs can't fix a bug so I just work around it or ask for random changes until it goes away.}
+    {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{2025}}}
 
 % focus -> fixation (сосредоточенность -> зацикленность):
 % Before: we worked on one task at a time, deep in the flow, without distractions.
@@ -140,10 +148,14 @@
 \contrast
   {Focus}{Сосредоточенность}
   {Fixation}{Зацикленность}
-  {The ability to perform deep work is becoming increasingly rare at exactly the same time it is becoming increasingly valuable in our economy.}
-  {\saidby{Cal Newport}{computer science professor at Georgetown}{\textit{Deep Work}}{2016}}
-  {I run 5 Claudes in parallel in my terminal.}
-  {\saidby{Boris Cherny}{creator of Claude Code}{Tweet \#2007179832300581177}{2026}}
+  {\pptQuote
+    {cal-newport.jpg}
+    {The ability to perform deep work is becoming increasingly rare at exactly the same time it is becoming increasingly valuable in our economy.}
+    {\saidby{Cal Newport}{computer science professor at Georgetown}{\textit{Deep Work}}{2016}}}
+  {\pptQuote
+    {boris-cherny.jpg}
+    {I run 5 Claudes in parallel in my terminal.}
+    {\saidby{Boris Cherny}{creator of Claude Code}{Tweet \#2007179832300581177}{2026}}}
 
 % curiosity -> nosiness (любознательность -> любопытство):
 % Before: we always wondered about the structure, architecture, and design of the code.
@@ -155,10 +167,14 @@
 \contrast
   {Curiosity}{Любознательность}
   {Nosiness}{Любопытство}
-  {Programs must be written for people to read, and only incidentally for machines to execute.}
-  {\saidby{Harold Abelson and Gerald Sussman}{MIT professors}{\textit{Structure and Interpretation of Computer Programs}}{1985}}
-  {There's a new kind of coding I call ‘vibe coding’, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists.}
-  {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{2025}}
+  {\pptQuote
+    {harold-abelson.jpg}
+    {Programs must be written for people to read, and only incidentally for machines to execute.}
+    {\saidby{Harold Abelson and Gerald Sussman}{MIT professors}{\textit{Structure and Interpretation of Computer Programs}}{1985}}}
+  {\pptQuote
+    {andrej-karpathy.jpg}
+    {There's a new kind of coding I call ‘vibe coding’, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists.}
+    {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{2025}}}
 
 % prudence -> paranoia (осторожность -> паранойя), merged with suspicion (недоверчивость, подозрительность) and meticulousness (дотошность):
 % this is distrust of the code.
@@ -171,10 +187,14 @@
 \contrast
   {Prudence}{Осторожность}
   {Paranoia}{Паранойя}
-  {Given enough eyeballs, all bugs are shallow.}
-  {\saidby{Eric S.\ Raymond}{open-source advocate}{\textit{The Cathedral and the Bazaar}}{1999}}
-  {I ‘Accept All’ always, I don't read the diffs anymore.}
-  {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{2025}}
+  {\pptQuote
+    {eric-raymond.jpg}
+    {Given enough eyeballs, all bugs are shallow.}
+    {\saidby{Eric S.\ Raymond}{open-source advocate}{\textit{The Cathedral and the Bazaar}}{1999}}}
+  {\pptQuote
+    {andrej-karpathy.jpg}
+    {I ‘Accept All’ always, I don't read the diffs anymore.}
+    {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{2025}}}
 
 % ownership -> possessiveness (хозяйское отношение -> собственничество):
 % this is distrust of the actors.
@@ -185,10 +205,14 @@
 \contrast
   {Ownership}{Хозяйское отношение}
   {Possessiveness}{Собственничество}
-  {You build it, you run it.}
-  {\saidby{Werner Vogels}{CTO of Amazon}{ACM Queue, vol.~4, no.~4}{2006}}
-  {It is our job to create computing technology such that nobody has to program.}
-  {\saidby{Jensen Huang}{CEO of NVIDIA}{World Governments Summit, Dubai}{2024}}
+  {\pptQuote
+    {werner-vogels.jpg}
+    {You build it, you run it.}
+    {\saidby{Werner Vogels}{CTO of Amazon}{ACM Queue, vol.~4, no.~4}{2006}}}
+  {\pptQuote
+    {jensen-huang.jpg}
+    {It is our job to create computing technology such that nobody has to program.}
+    {\saidby{Jensen Huang}{CEO of NVIDIA}{World Governments Summit, Dubai}{2024}}}
 
 \citch{
   \qrcode[height=12em]{https://t.me/yegor256news}
