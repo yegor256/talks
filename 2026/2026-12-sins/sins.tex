@@ -36,13 +36,67 @@
   \thedate
   }
 
-% sensitivity (чувствительность, ранимость)
-% gullibility (недоверчивость, подозрительность)
-% kindness (доброта)
-% prudence (осторожность)
-% curiosity (любознательность)
-% pettiness (мелочность)
-% arrogance (высокомерие)
+\citch{
+  ``The three great virtues of a programmer:
+  laziness, impatience, and hubris.''
+  \par
+  {\color{gray}\scriptsize
+    Larry Wall, \textit{Programming Perl}, 1991}
+  }
+
+\citch{
+  Vices turned into virtues back then.
+  \par
+  Today, virtues turn into sins.
+  }
+
+\citch{
+  Code was expensive.
+  \par
+  Now code is cheap, but attention is expensive.
+  }
+
+\citch{
+  Sensitivity, kindness, patience, focus,
+  curiosity, prudence, ownership.
+  }
+
+% sensitivity (чувствительность, ранимость):
+% when my code is rejected or a reviewer says I'm wrong, I worry and take it to heart.
+% Before, it was a virtue, because the code was a piece of me and I cared about it.
+% Now it's a sin, because the code was written by an agent and will be rewritten tomorrow.
+
+% kindness (доброта):
+% when a programmer writes something, we treat it with respect.
+% We don't reject a pull request just because one CI job is red.
+% We approach the coder, help, and assist.
+% Now it's a sin, because an agent doesn't need our help: rejecting and regenerating is cheaper.
+
+% patience (терпение, упорство), merged with thrift (бережливость):
+% we spend hours debugging to find the root cause of a problem.
+% We keep and reuse old code, refactor it instead of rewriting, and never start from scratch.
+% Now it's a sin, because throwing the code away and generating it again is often cheaper than fixing it.
+
+% focus (сосредоточенность):
+% we work on one task at a time, deep in the flow, without distractions.
+% Now it's a sin, because the job is to run many agents in parallel, and staying focused on one of them leaves the others idle.
+
+% curiosity (любознательность):
+% we always wonder about the structure, architecture, and design of the code.
+% We aim to know everything and become the king of knowledge.
+% If a repository is unknown to us, we think it's a problem and we must learn all of it, otherwise we are not architects.
+% Now it's a sin, because the codebase grows faster than anyone can read it, and the agent knows it better.
+
+% prudence (осторожность), merged with suspicion (недоверчивость, подозрительность) and meticulousness (дотошность):
+% changing code, especially production-critical code, must be done with care, so we don't break things.
+% We never accept changes blindly: we review every line, suspecting bugs and faults.
+% We pay attention to small details, because "the devil is in the details", and try not to lose a single piece of information.
+% Now it's a sin, because reading every line doesn't scale with the volume agents produce.
+% The new virtue is to move distrust from reading code to building automated checks we can rely on.
+
+% ownership (хозяйское отношение, чувство собственности):
+% the desire to control what's going on and to act ourselves, because others (people or AI agents) may screw things up.
+% Now it's a sin, because the one who holds control becomes the bottleneck for all the agents.
 
 \citch{
   \qrcode[height=12em]{https://t.me/yegor256news}
