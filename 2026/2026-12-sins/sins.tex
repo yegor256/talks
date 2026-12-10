@@ -38,18 +38,18 @@
       \end{minipage}
     \end{minipage}}}
 
-\newcommand\chart[3]{%
+\newcommand\chart[4][1]{%
   \citch{%
     \begin{minipage}{.9\linewidth}
       \begin{minipage}{.55\linewidth}
-        \includegraphics[width=\linewidth,height=.45\paperheight,keepaspectratio]{#1}
+        \pptPic{#1}{#2}
       \end{minipage}%
       \hfill
       \begin{minipage}{.4\linewidth}
         \raggedright
-        {\Large #2}
+        {\Large #3}
         \par\vspace{1em}
-        #3
+        #4
       \end{minipage}
     \end{minipage}}}
 
@@ -125,7 +125,7 @@
   {3.5$\times$ more code per developer in \hs{one year}}
   {\saidby{Greptile}{maker of an AI code reviewer}{\textit{The State of AI Coding: Q2 2026}, Chart~1.2}{2026}}
 
-\chart
+\chart[.8]
   {a16z-llmflation.jpg}
   {1000$\times$ cheaper tokens in \hs{three years}}
   {\saidby{Guido Appenzeller}{partner at Andreessen Horowitz}{\textit{Welcome to LLMflation}}{2024}}
