@@ -5,12 +5,34 @@
 \usepackage[nominutes,template,scheme=dark]{ppt-slides}
 \usepackage[static]{clicks}
 \usepackage[synonym=hs,colored,color=orange]{handstroke}
-\usepackage{../../lecture-notes/notes}
+\usepackage[russian]{../../lecture-notes/notes}
 \usepackage{svg}
 \usepackage{tikz}
   \usetikzlibrary{shadows}
 
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
+
+\newcommand\contrast[8]{%
+  \citch{%
+    {\Large #1 $\rightarrow$ {\color{orange}#3}}
+    \par
+    {\color{gray}\small #2 $\rightarrow$ #4}
+    \par\vspace{2em}
+    \begin{minipage}{.8\linewidth}
+      \begin{minipage}[t]{.46\linewidth}
+        \raggedright\small
+        “#5”
+        \par\vspace{.5em}
+        {\color{gray}\scriptsize #6}
+      \end{minipage}%
+      \hfill
+      \begin{minipage}[t]{.46\linewidth}
+        \raggedright\small
+        “#7”
+        \par\vspace{.5em}
+        {\color{gray}\scriptsize #8}
+      \end{minipage}
+    \end{minipage}}}
 
 \graphicspath{{../../faces/}}
 
@@ -37,8 +59,8 @@
   }
 
 \citch{
-  ``The three great virtues of a programmer:
-  laziness, impatience, and hubris.''
+  “The three great virtues of a programmer:
+  laziness, impatience, and hubris.”
   \par
   {\color{gray}\scriptsize
     Larry Wall, \textit{Programming Perl}, 1991}
@@ -66,6 +88,14 @@
 % Now: it's a sin, because generating three prototypes and keeping the best one is faster than thinking up front.
 % Instead: experiment, compare, and decide by looking at working code.
 
+\contrast
+  {Deliberation}{Обдуманность}
+  {Hesitation}{Нерешительность}
+  {Talk is cheap. Show me the code.}
+  {Linus Torvalds, creator of Linux\newline Linux kernel mailing list, August 25, 2000}
+  {Writing code is cheap now.}
+  {Simon Willison, co-creator of Django\newline \textit{Agentic Engineering Patterns}, 2026}
+
 % kindness -> indulgence (доброта -> потакание):
 % Before: when a programmer wrote something, we treated it with respect.
 % We didn't reject a pull request just because one CI job was red.
@@ -73,16 +103,40 @@
 % Now: it's a sin when the author is an agent, because an agent doesn't need our help: rejecting and regenerating is cheaper.
 % Instead: be strict with generated code and save kindness for people.
 
+\contrast
+  {Kindness}{Доброта}
+  {Indulgence}{Потакание}
+  {Critique code instead of people — be kind to the coder, not to the code.}
+  {Gerald Weinberg, pioneer of software psychology\newline \textit{Ten Commandments of Egoless Programming}, after his 1971 book}
+  {All models tend to do better if you threaten them, like with physical violence.}
+  {Sergey Brin, co-founder of Google\newline All-In Podcast, Live from Miami, May 2025}
+
 % patience -> stubbornness (терпение -> упрямство), merged with thrift (бережливость):
 % Before: we spent hours debugging to find the root cause of a problem.
 % We kept and reused old code, refactored it instead of rewriting, and never started from scratch.
 % Now: it's a sin, because throwing the code away and generating it again is often cheaper than fixing it.
 % Instead: capture the lesson in a test or a prompt, then regenerate.
 
-% focus -> tunnel vision (сосредоточенность -> туннельное зрение):
+\contrast
+  {Patience}{Терпение}
+  {Stubbornness}{Упрямство}
+  {They did it by making the single worst strategic mistake that any software company can make: they decided to rewrite the code from scratch.}
+  {Joel Spolsky, co-founder of Stack Overflow\newline \textit{Things You Should Never Do, Part I}, April 2000}
+  {Sometimes the LLMs can't fix a bug so I just work around it or ask for random changes until it goes away.}
+  {Andrej Karpathy, co-founder of OpenAI\newline Tweet \#1886192184808149383, February 2025}
+
+% focus -> fixation (сосредоточенность -> зацикленность):
 % Before: we worked on one task at a time, deep in the flow, without distractions.
 % Now: it's a sin, because the job is to run many agents in parallel, and staying focused on one of them leaves the others idle.
 % Instead: switch quickly between agents and keep all of them busy.
+
+\contrast
+  {Focus}{Сосредоточенность}
+  {Fixation}{Зацикленность}
+  {The ability to perform deep work is becoming increasingly rare at exactly the same time it is becoming increasingly valuable in our economy.}
+  {Cal Newport, computer science professor at Georgetown\newline \textit{Deep Work}, 2016}
+  {I run 5 Claudes in parallel in my terminal.}
+  {Boris Cherny, creator of Claude Code\newline Tweet \#2007179832300581177, January 2026}
 
 % curiosity -> nosiness (любознательность -> любопытство):
 % Before: we always wondered about the structure, architecture, and design of the code.
@@ -90,6 +144,14 @@
 % If a repository was unknown to us, we thought it was a problem and we had to learn all of it, otherwise we were not architects.
 % Now: it's a sin, because the codebase grows faster than anyone can read it, and learning all of it up front wastes attention.
 % Instead: learn just in time, asking the agent about the part you need right now.
+
+\contrast
+  {Curiosity}{Любознательность}
+  {Nosiness}{Любопытство}
+  {Programs must be written for people to read, and only incidentally for machines to execute.}
+  {Harold Abelson and Gerald Sussman, MIT professors\newline \textit{Structure and Interpretation of Computer Programs}, 1985}
+  {There's a new kind of coding I call ‘vibe coding’, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists.}
+  {Andrej Karpathy, co-founder of OpenAI\newline Tweet \#1886192184808149383, February 2025}
 
 % prudence -> paranoia (осторожность -> паранойя), merged with suspicion (недоверчивость, подозрительность) and meticulousness (дотошность):
 % this is distrust of the code.
@@ -99,11 +161,27 @@
 % Now: it's a sin, because reading every line doesn't scale with the volume agents produce.
 % Instead: move distrust from reading code to building automated checks we can rely on.
 
+\contrast
+  {Prudence}{Осторожность}
+  {Paranoia}{Паранойя}
+  {Given enough eyeballs, all bugs are shallow.}
+  {Eric S.\ Raymond, open-source advocate\newline \textit{The Cathedral and the Bazaar}, 1999}
+  {I ‘Accept All’ always, I don't read the diffs anymore.}
+  {Andrej Karpathy, co-founder of OpenAI\newline Tweet \#1886192184808149383, February 2025}
+
 % ownership -> possessiveness (хозяйское отношение -> собственничество):
 % this is distrust of the actors.
 % Before: we wanted to control what was going on and do the work with our own hands, because others, people or agents, might screw things up.
 % Now: it's a sin, because the one who holds control becomes the bottleneck for all the agents.
 % Instead: delegate the work and own only the goals and the rules.
+
+\contrast
+  {Ownership}{Хозяйское отношение}
+  {Possessiveness}{Собственничество}
+  {You build it, you run it.}
+  {Werner Vogels, CTO of Amazon\newline ACM Queue, vol.~4, no.~4, 2006}
+  {It is our job to create computing technology such that nobody has to program.}
+  {Jensen Huang, CEO of NVIDIA\newline World Governments Summit, Dubai, February 2024}
 
 \citch{
   \qrcode[height=12em]{https://t.me/yegor256news}
