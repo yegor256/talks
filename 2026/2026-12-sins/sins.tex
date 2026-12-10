@@ -17,9 +17,10 @@
 
 \newcommand\contrast[8]{%
   \citch{%
-    {\Large {\color{green}#1} $\rightarrow$ {\color{red}#3}}
-    \par
-    {\color{gray}\small #2 $\rightarrow$ #4}
+    \begin{tabular}{@{}c@{\quad}c@{\quad}c@{}}
+      {\Large\color{green}#1} & {\Large$\rightarrow$} & {\Large\color{red}#3} \\
+      {\small\color{gray}#2} & & {\small\color{gray}#4}
+    \end{tabular}
     \par\vspace{2em}
     \begin{minipage}{.8\linewidth}
       \begin{minipage}[t]{.46\linewidth}
