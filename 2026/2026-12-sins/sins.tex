@@ -57,46 +57,53 @@
   }
 
 \citch{
-  Sensitivity, kindness, patience, focus,
+  Deliberation, kindness, patience, focus,
   curiosity, prudence, ownership.
   }
 
-% sensitivity (чувствительность, ранимость):
-% when my code is rejected or a reviewer says I'm wrong, I worry and take it to heart.
-% Before, it was a virtue, because the code was a piece of me and I cared about it.
-% Now it's a sin, because the code was written by an agent and will be rewritten tomorrow.
+% deliberation -> hesitation (обдуманность -> нерешительность):
+% Before: we designed carefully before writing a single line, because code was expensive to write and to throw away.
+% Now: it's a sin, because generating three prototypes and keeping the best one is faster than thinking up front.
+% Instead: experiment, compare, and decide by looking at working code.
 
-% kindness (доброта):
-% when a programmer writes something, we treat it with respect.
-% We don't reject a pull request just because one CI job is red.
-% We approach the coder, help, and assist.
-% Now it's a sin, because an agent doesn't need our help: rejecting and regenerating is cheaper.
+% kindness -> indulgence (доброта -> потакание):
+% Before: when a programmer wrote something, we treated it with respect.
+% We didn't reject a pull request just because one CI job was red.
+% We approached the coder, helped, and assisted.
+% Now: it's a sin when the author is an agent, because an agent doesn't need our help: rejecting and regenerating is cheaper.
+% Instead: be strict with generated code and save kindness for people.
 
-% patience (терпение, упорство), merged with thrift (бережливость):
-% we spend hours debugging to find the root cause of a problem.
-% We keep and reuse old code, refactor it instead of rewriting, and never start from scratch.
-% Now it's a sin, because throwing the code away and generating it again is often cheaper than fixing it.
+% patience -> stubbornness (терпение -> упрямство), merged with thrift (бережливость):
+% Before: we spent hours debugging to find the root cause of a problem.
+% We kept and reused old code, refactored it instead of rewriting, and never started from scratch.
+% Now: it's a sin, because throwing the code away and generating it again is often cheaper than fixing it.
+% Instead: capture the lesson in a test or a prompt, then regenerate.
 
-% focus (сосредоточенность):
-% we work on one task at a time, deep in the flow, without distractions.
-% Now it's a sin, because the job is to run many agents in parallel, and staying focused on one of them leaves the others idle.
+% focus -> tunnel vision (сосредоточенность -> туннельное зрение):
+% Before: we worked on one task at a time, deep in the flow, without distractions.
+% Now: it's a sin, because the job is to run many agents in parallel, and staying focused on one of them leaves the others idle.
+% Instead: switch quickly between agents and keep all of them busy.
 
-% curiosity (любознательность):
-% we always wonder about the structure, architecture, and design of the code.
-% We aim to know everything and become the king of knowledge.
-% If a repository is unknown to us, we think it's a problem and we must learn all of it, otherwise we are not architects.
-% Now it's a sin, because the codebase grows faster than anyone can read it, and the agent knows it better.
+% curiosity -> nosiness (любознательность -> любопытство):
+% Before: we always wondered about the structure, architecture, and design of the code.
+% We aimed to know everything and become the king of knowledge.
+% If a repository was unknown to us, we thought it was a problem and we had to learn all of it, otherwise we were not architects.
+% Now: it's a sin, because the codebase grows faster than anyone can read it, and learning all of it up front wastes attention.
+% Instead: learn just in time, asking the agent about the part you need right now.
 
-% prudence (осторожность), merged with suspicion (недоверчивость, подозрительность) and meticulousness (дотошность):
-% changing code, especially production-critical code, must be done with care, so we don't break things.
-% We never accept changes blindly: we review every line, suspecting bugs and faults.
-% We pay attention to small details, because "the devil is in the details", and try not to lose a single piece of information.
-% Now it's a sin, because reading every line doesn't scale with the volume agents produce.
-% The new virtue is to move distrust from reading code to building automated checks we can rely on.
+% prudence -> paranoia (осторожность -> паранойя), merged with suspicion (недоверчивость, подозрительность) and meticulousness (дотошность):
+% this is distrust of the code.
+% Before: changing code, especially production-critical code, had to be done with care, so we didn't break things.
+% We never accepted changes blindly: we reviewed every line, suspecting bugs and faults.
+% We paid attention to small details, because "the devil is in the details", and tried not to lose a single piece of information.
+% Now: it's a sin, because reading every line doesn't scale with the volume agents produce.
+% Instead: move distrust from reading code to building automated checks we can rely on.
 
-% ownership (хозяйское отношение, чувство собственности):
-% the desire to control what's going on and to act ourselves, because others (people or AI agents) may screw things up.
-% Now it's a sin, because the one who holds control becomes the bottleneck for all the agents.
+% ownership -> possessiveness (хозяйское отношение -> собственничество):
+% this is distrust of the actors.
+% Before: we wanted to control what was going on and do the work with our own hands, because others, people or agents, might screw things up.
+% Now: it's a sin, because the one who holds control becomes the bottleneck for all the agents.
+% Instead: delegate the work and own only the goals and the rules.
 
 \citch{
   \qrcode[height=12em]{https://t.me/yegor256news}
