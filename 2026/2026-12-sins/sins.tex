@@ -6,7 +6,7 @@
 \usepackage[static]{clicks}
 \usepackage[synonym=hs,colored,color=orange]{handstroke}
 \usepackage[russian]{../../lecture-notes/notes}
-\usepackage{svg}
+\usepackage[notransparent]{svg}
 \usepackage{tikz}
   \usetikzlibrary{shadows}
 
@@ -15,7 +15,7 @@
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
 \newcommand\saidby[4]{%
-  {\color{gray}\scriptsize #1, #2, #3, {\color{orange}#4}}}
+  {\color{gray}\scriptsize #1, #2, #3, {\color{orange}#4}\par}}
 
 \newcommand\contrast[6]{%
   \citch{%
@@ -38,7 +38,7 @@
       \end{minipage}
     \end{minipage}}}
 
-\newcommand\chart[4][1]{%
+\newcommand\chart[4][.98]{%
   \citch{%
     \begin{minipage}{.9\linewidth}
       \begin{minipage}{.55\linewidth}
@@ -343,6 +343,33 @@
     {I ‘Accept All’ always, \hs{I don't read the diffs} anymore.}
     {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{2025}}}
 
+\chart[.8]
+  {cisco-density.jpg}
+  {Reviewers find almost \hs{no defects} after 400 lines
+    \par\vspace{.5em}{\small\color{gray}2,500 code reviews, 50 programmers, 3.2 million lines of code at Cisco}}
+  {\saidby{Jason Cohen}{SmartBear}{\textit{Best Kept Secrets of Peer Code Review}}{2006}}
+
+\citch{%
+  {\Huge\hs{15\%}}
+  \par\vspace{1em}
+  {\Large of code review comments point to a possible defect}
+  \par\vspace{.5em}
+  {\small\color{gray}At least half of them are about maintainability, not bugs}
+  \par\vspace{1em}
+  \saidby{Jacek Czerwonka et al.}{Microsoft}{\textit{Code Reviews Do Not Find Bugs}, ICSE}{2015}}
+
+\chart
+  {faros-review.jpg}
+  {With AI, teams merge twice as many pull requests, and \hs{review takes twice as long}
+    \par\vspace{.5em}{\small\color{gray}10,000+ developers in 1,255 teams: high vs.\ low AI adoption}}
+  {\saidby{Faros AI}{engineering analytics vendor}{\textit{The AI Productivity Paradox Report}}{2025}}
+
+\chart[.6]
+  {openai-layers.jpg}
+  {Humans may review pull requests, but \hs{aren’t required to}
+    \par\vspace{.5em}{\small\color{gray}A million lines in five months, none written by hand; custom linters and structural tests enforce these layers}}
+  {\saidby{Ryan Lopopolo}{OpenAI}{\textit{Harness Engineering: Leveraging Codex in an Agent-First World}}{2026}}
+
 % ownership -> possessiveness (хозяйское отношение -> собственничество):
 % this is distrust of the actors.
 % Before: we wanted to control what was going on and do the work with our own hands, because others, people or agents, might screw things up.
@@ -360,6 +387,33 @@
     {jensen-huang.jpg}
     {It is our job to create computing technology such that \hs{nobody has to program}.}
     {\saidby{Jensen Huang}{CEO of NVIDIA}{World Governments Summit, Dubai}{2024}}}
+
+\chart
+  {metr-slowdown.jpg}
+  {Experienced developers in their own repositories were \hs{19\% slower} with AI
+    \par\vspace{.5em}{\small\color{gray}16 developers, 246 tasks; they knew their code well and accepted fewer than 44\% of AI suggestions}}
+  {\saidby{Joel Becker et al.}{METR}{\textit{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}, arXiv:2507.09089}{2025}}
+
+\chart
+  {anthropic-auto-approve.jpg}
+  {The more experienced the user, the more often they \hs{auto-approve} everything
+    \par\vspace{.5em}{\small\color{gray}Share of Claude Code sessions with full auto-approve, by number of prior sessions}}
+  {\saidby{Anthropic}{maker of Claude Code}{\textit{Measuring AI Agent Autonomy in Practice}}{2026}}
+
+\citch{%
+  {\Large Three developers, \hs{74\%} of the code changes made by the LLM}
+  \par\vspace{1em}
+  \pptPic{.5}{google-migration.jpg}
+  \par\vspace{.5em}
+  {\small\color{gray}39 migrations, 93,574 edits in twelve months; developers estimate half the time of manual migrations}
+  \par\vspace{1em}
+  \saidby{Celal Ziftci et al.}{Google}{\textit{Migrating Code At Scale With LLMs At Google}, FSE}{2025}}
+
+\lnPitch{
+  \pptQuote
+    {andy-jassy.jpg}
+    {We estimate this has saved us the equivalent of 4,500 developer-years of work (yes, that number is crazy but, real)\ldots{} And, our developers shipped 79\% of the auto-generated code reviews \hs{without any additional changes}.}
+    {\saidby{Andy Jassy}{CEO of Amazon}{on upgrading to Java~17 with Amazon~Q, LinkedIn post}{2024}}}
 
 \citch{
   \qrcode[height=12em]{https://t.me/yegor256news}
