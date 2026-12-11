@@ -9,6 +9,7 @@
 \usepackage[notransparent]{svg}
 \usepackage{tikz}
   \usetikzlibrary{shadows}
+\usepackage{varwidth}
 
 \setquotestyle{english}
 
@@ -38,20 +39,23 @@
       \end{minipage}
     \end{minipage}}}
 
+\newsavebox\chartpic
 \newcommand\chart[4][.98]{%
   \citch{%
-    \begin{minipage}{.9\linewidth}
-      \begin{minipage}{.55\linewidth}
-        \pptPic{#1}{#2}
-      \end{minipage}%
-      \hfill
-      \begin{minipage}{.4\linewidth}
-        \raggedright
-        {\Large #3}
-        \par\vspace{1em}
-        #4
-      \end{minipage}
-    \end{minipage}}}
+    \begin{lrbox}{\chartpic}%
+      \setlength{\columnwidth}{.495\linewidth}%
+      \pptPic{#1}{#2}%
+    \end{lrbox}%
+    \begin{minipage}{\wd\chartpic}%
+      \usebox{\chartpic}%
+    \end{minipage}%
+    \hspace{.045\linewidth}%
+    \begin{varwidth}{.36\linewidth}
+      \raggedright
+      {\Large #3}
+      \par\vspace{1em}
+      #4
+    \end{varwidth}}}
 
 \graphicspath{{../../faces/}}
 
@@ -389,31 +393,32 @@
     {\saidby{Jensen Huang}{CEO of NVIDIA}{World Governments Summit, Dubai}{2024}}}
 
 \chart
-  {metr-slowdown.jpg}
-  {Experienced developers in their own repositories were \hs{19\% slower} with AI
-    \par\vspace{.5em}{\small\color{gray}16 developers, 246 tasks; they knew their code well and accepted fewer than 44\% of AI suggestions}}
-  {\saidby{Joel Becker et al.}{METR}{\textit{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}, arXiv:2507.09089}{2025}}
-
-\chart
   {anthropic-auto-approve.jpg}
   {The more experienced the user, the more often they \hs{auto-approve} everything
     \par\vspace{.5em}{\small\color{gray}Share of Claude Code sessions with full auto-approve, by number of prior sessions}}
   {\saidby{Anthropic}{maker of Claude Code}{\textit{Measuring AI Agent Autonomy in Practice}}{2026}}
 
-\citch{%
-  {\Large Three developers, \hs{74\%} of the code changes made by the LLM}
-  \par\vspace{1em}
-  \pptPic{.5}{google-migration.jpg}
-  \par\vspace{.5em}
-  {\small\color{gray}39 migrations, 93,574 edits in twelve months; developers estimate half the time of manual migrations}
-  \par\vspace{1em}
-  \saidby{Celal Ziftci et al.}{Google}{\textit{Migrating Code At Scale With LLMs At Google}, FSE}{2025}}
+\lnPitch{
+  \pptQuote
+    {sundar-pichai.jpg}
+    {Today, \hs{75\% of all new code} at Google is now AI-generated and approved by engineers, up from 50\% last fall. We’re now shifting to truly agentic workflows. Our engineers are orchestrating fully autonomous digital task forces, firing off agents and accomplishing incredible things.}
+    {\saidby{Sundar Pichai}{CEO of Google}{\textit{Cloud Next ’26: Momentum and Innovation at Google Scale}}{2026}}}
 
 \lnPitch{
   \pptQuote
     {andy-jassy.jpg}
     {We estimate this has saved us the equivalent of 4,500 developer-years of work (yes, that number is crazy but, real)\ldots{} And, our developers shipped 79\% of the auto-generated code reviews \hs{without any additional changes}.}
     {\saidby{Andy Jassy}{CEO of Amazon}{on upgrading to Java~17 with Amazon~Q, LinkedIn post}{2024}}}
+
+\citch{%
+  \begin{minipage}{.8\linewidth}
+    \centering
+    {\Large METR had to redesign its study: developers \hs{refused to work without AI}}
+    \par\vspace{1em}
+    {\small\color{gray}“My head’s going to explode if I try to do too much the old fashioned way because it’s like trying to get across the city walking when all of a sudden I was more used to taking an Uber.”~\textemdash{}~a~developer~from~the~study}
+    \par\vspace{1em}
+    \saidby{Joel Becker et al.}{METR}{\textit{We Are Changing Our Developer Productivity Experiment Design}}{2026}
+  \end{minipage}}
 
 \citch{
   \qrcode[height=12em]{https://t.me/yegor256news}
