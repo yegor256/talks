@@ -52,7 +52,7 @@
     \hspace{.045\linewidth}%
     \begin{varwidth}{.36\linewidth}
       \raggedright
-      {\Large #3}
+      {\large #3}
       \par\vspace{1em}
       #4
     \end{varwidth}}}
@@ -126,12 +126,12 @@
 
 \chart
   {greptile-output.jpg}
-  {3.5$\times$ more code per developer in \hs{one year}}
+  {“Over the same twelve months, lines changed per developer \hs{grew 3.5x}, from 6,032 to 20,972.”}
   {\saidby{Greptile}{maker of an AI code reviewer}{\textit{The State of AI Coding: Q2 2026}, Chart~1.2}{2026}}
 
 \chart[.8]
   {a16z-llmflation.jpg}
-  {1000$\times$ cheaper tokens in \hs{three years}}
+  {“The cost of LLM inference has dropped by a factor of \hs{1,000 in 3 years}.”}
   {\saidby{Guido Appenzeller}{partner at Andreessen Horowitz}{\textit{Welcome to LLMflation}}{2024}}
 
 \chart
@@ -141,18 +141,21 @@
 
 \chart
   {kraishan-reverts.jpg}
-  {Agents’ code is reverted \hs{no more often} than humans’
+  {“Codex PRs were reverted at about half the human rate, Devin PRs at about 1.3 times it, and the other three agents were \hs{statistically indistinguishable} from humans.”
     \par\vspace{.5em}{\small\color{gray}The dashed line is the human baseline}}
   {\saidby{Obada Kraishan}{Texas Tech University}{\textit{Not All Agents Are Equal}, arXiv:2609.17598}{2026}}
 
 \citch{%
-  {\Large Yet agents’ code is \hs{harder to build on} than humans’}
-  \par\vspace{1em}
-  \pptPic{.6}{patel-maintainability.jpg}
-  \par\vspace{.5em}
-  {\small\color{gray}HA: an agent extends human code; AA: an agent extends agent code}
-  \par\vspace{1em}
-  \saidby{Shaswat Patel et al.}{New York University and CMU}{\textit{Is Agent Code Less Maintainable Than Human Code?}, arXiv:2606.21804}{2026}}
+  \begin{minipage}{.8\linewidth}
+    \centering
+    {\Large “\ldots building on agent code leads to drops in downstream task resolve rates \hs{more often} than building on human code\ldots”}
+    \par\vspace{1em}
+    \pptPic{.5}{patel-maintainability.jpg}
+    \par\vspace{.5em}
+    {\small\color{gray}HA: an agent extends human code; AA: an agent extends agent code}
+    \par\vspace{1em}
+    \saidby{Shaswat Patel et al.}{New York University and CMU}{\textit{Is Agent Code Less Maintainable Than Human Code?}, arXiv:2606.21804}{2026}
+  \end{minipage}}
 
 % kindness -> indulgence (доброта -> потакание):
 % Before: when a programmer wrote something, we treated it with respect.
@@ -181,18 +184,18 @@
 
 \chart
   {dobariya-tone.jpg}
-  {Rude prompts are \hs{more accurate} than polite ones
+  {“Contrary to expectations, impolite prompts \hs{consistently outperformed} polite ones\ldots”
     \par\vspace{.5em}{\small\color{gray}ChatGPT-4o, 50 multiple-choice questions, 10 runs}}
   {\saidby{Om Dobariya and Akhil Kumar}{Penn State University}{\textit{Mind Your Tone}, arXiv:2510.04950}{2025}}
 
 \chart[.7]
   {brown-monkeys.jpg}
-  {250 attempts solve \hs{3.5$\times$ more} issues than one}
+  {“When we apply repeated sampling to SWE-bench Lite, the fraction of issues solved with DeepSeek-Coder-V2-Instruct increases from 15.9\% with one sample to \hs{56\% with 250 samples}\ldots”}
   {\saidby{Bradley Brown et al.}{Stanford, Oxford, and Google DeepMind}{\textit{Large Language Monkeys}, arXiv:2407.21787}{2024}}
 
 \chart
   {huang-sentiment.jpg}
-  {Agents’ code is nearly twice as redundant, yet reviewers are \hs{less angry} at it}
+  {“In contrast to the quality issues, our emotions analysis reveals that reviewers tend to express more neutral or \hs{positive emotions} towards AI-generated contributions than human ones.”}
   {\saidby{Haoming Huang et al.}{Institute of Science Tokyo and others}{\textit{More Code, Less Reuse}, MSR}{2026}}
 
 % patience -> stubbornness (терпение -> упрямство), merged with thrift (бережливость):
@@ -215,19 +218,19 @@
 
 \chart
   {adnan-decay.jpg}
-  {Models lose 60–80\% of their debugging ability \hs{within two or three attempts}
+  {“\ldots most models lose 60-80\% of their debugging capability \hs{within just 2-3 attempts}\ldots”
     \par\vspace{.5em}{\small\color{gray}GPT-4 on HumanEval: effectiveness of each next attempt, \%}}
   {\saidby{Muntasir Adnan and Carlos Kuhn}{University of Canberra}{\textit{The Debugging Decay Index}, arXiv:2506.18403}{2025}}
 
 \chart[.5]
   {laban-lost.jpg}
-  {When a model takes a wrong turn, it gets lost and \hs{does not recover}
+  {“\ldots when LLMs take a wrong turn in a conversation, they get lost and \hs{do not recover}.”
     \par\vspace{.5em}{\small\color{gray}15 models, 200,000+ conversations: 39\% worse in many turns than in one}}
   {\saidby{Philippe Laban et al.}{Microsoft and Salesforce}{\textit{LLMs Get Lost in Multi-Turn Conversation}, arXiv:2505.06120}{2025}}
 
 \chart[.7]
   {olausson-repair.jpg}
-  {At the same budget, repairing code is \hs{no better} than generating it again
+  {“We find that when the cost of carrying out repair is taken into account, performance gains are often modest, vary a lot between subsets of the data, and are \hs{sometimes not present at all}.”
     \par\vspace{.5em}{\small\color{gray}GPT-3.5 on APPS: the line is fresh programs, the markers are repairs}}
   {\saidby{Theo Olausson et al.}{MIT and Microsoft}{\textit{Is Self-Repair a Silver Bullet for Code Generation?}, ICLR}{2024}}
 
@@ -256,24 +259,24 @@
 
 \chart
   {anthropic-agent-hours.jpg}
-  {Agents work \hs{six times} as many hours as the people who run them
+  {“By August interactive AI agent hours outnumbered employees’ \hs{six to one}.”
     \par\vspace{.5em}{\small\color{gray}“An army of Claudes, with every one asking for my attention”}}
   {\saidby{Nathan Wilmers et al.}{Anthropic}{\textit{How Employment Is Changing at Anthropic}}{2026}}
 
 \chart
   {openai-concurrency.jpg}
-  {Only \hs{one in nine} OpenAI employees works with a single agent at a time
+  {“Among OpenAI users, however, workflows have become \hs{far more parallelized}.”
     \par\vspace{.5em}{\small\color{gray}Peak number of agents running at once, one week of June}}
   {\saidby{Drew Johnston et al.}{OpenAI}{\textit{The Shift to Agentic AI: Evidence from Codex}, arXiv:2606.26959}{2026}}
 
 \chart[.8]
   {openai-runtime.jpg}
-  {The top 1\% of OpenAI employees run \hs{71 agent-hours} a day
+  {“Because overlapping turns are summed, a user’s cumulative runtime during a day \hs{can exceed 24 hours}.”
     \par\vspace{.5em}{\small\color{gray}A day has 24 hours, so several agents are always running}}
   {\saidby{Drew Johnston et al.}{OpenAI}{\textit{The Shift to Agentic AI: Evidence from Codex}, arXiv:2606.26959}{2026}}
 
 \citch{%
-  {\Large Better agent supervision: \hs{63\% more} tickets per minute}
+  {\Large “\ldots ParallelPilot increased tickets completed per minute \hs{by 63\%}\ldots”}
   \par\vspace{1em}
   \pptPic{.7}{parallelpilot-throughput.jpg}
   \par\vspace{.5em}
@@ -302,28 +305,29 @@
 
 \chart[.65]
   {xia-comprehension.jpg}
-  {Programmers spend \hs{58\%} of their time understanding code
+  {“Our study finds that on average developers spend \hs{58 percent} of their time on program comprehension activities\ldots”
     \par\vspace{.5em}{\small\color{gray}78 developers, 3,148 working hours; each violin is one of seven projects}}
   {\saidby{Xin Xia et al.}{Zhejiang University and others}{\textit{Measuring Program Comprehension}, IEEE TSE}{2018}}
 
 \citch{%
-  {\Huge\hs{15,000,000}}
-  \par\vspace{1em}
-  {\Large lines of code changed at Google every week}
-  \par\vspace{.5em}
-  {\small\color{gray}In 2014, by humans, in a repository of 2 billion lines}
-  \par\vspace{1em}
-  \saidby{Rachel Potvin and Josh Levenberg}{Google}{\textit{Why Google Stores Billions of Lines of Code in a Single Repository}, CACM}{2016}}
+  \begin{minipage}{.8\linewidth}
+    \centering
+    {\Large “\ldots approximately \hs{15 million lines of code} were changed in approximately 250,000 files in the Google repository on a weekly basis.”}
+    \par\vspace{.5em}
+    {\small\color{gray}In 2014, by humans, in a repository of 2 billion lines}
+    \par\vspace{1em}
+    \saidby{Rachel Potvin and Josh Levenberg}{Google}{\textit{Why Google Stores Billions of Lines of Code in a Single Repository}, CACM}{2016}
+  \end{minipage}}
 
 \chart[.75]
   {shen-personas.jpg}
-  {Those who \hs{ask} the AI learn, those who delegate to it don’t
+  {“Participants who fully delegated coding tasks showed some productivity improvements, but \hs{at the cost of learning} the library.”
     \par\vspace{.5em}{\small\color{gray}Quiz scores after learning a new Python library with AI, by style of use}}
   {\saidby{Judy Hanwen Shen and Alex Tamkin}{Anthropic}{\textit{How AI Impacts Skill Formation}, arXiv:2601.20245}{2026}}
 
 \chart
   {balepur-understanding.jpg}
-  {Agents help finish the task but \hs{harm understanding} of the code
+  {“Relative to chatbots, agents initially help users complete the task but \hs{largely harm comprehension}.”
     \par\vspace{.5em}{\small\color{gray}54 students: the agent writes the code vs.\ the user writes it with a chatbot}}
   {\saidby{Nishant Balepur et al.}{University of Maryland and others}{\textit{(Im)Paired Programming}, arXiv:2607.26375}{2026}}
 
@@ -349,28 +353,29 @@
 
 \chart[.8]
   {cisco-density.jpg}
-  {Reviewers find almost \hs{no defects} after 400 lines
+  {“Defect density dramatically decreases when the number of lines of inspection goes above 200, and is \hs{almost zero after 400}.”
     \par\vspace{.5em}{\small\color{gray}2,500 code reviews, 50 programmers, 3.2 million lines of code at Cisco}}
   {\saidby{Jason Cohen}{SmartBear}{\textit{Best Kept Secrets of Peer Code Review}}{2006}}
 
 \citch{%
-  {\Huge\hs{15\%}}
-  \par\vspace{1em}
-  {\Large of code review comments point to a possible defect}
-  \par\vspace{.5em}
-  {\small\color{gray}At least half of them are about maintainability, not bugs}
-  \par\vspace{1em}
-  \saidby{Jacek Czerwonka et al.}{Microsoft}{\textit{Code Reviews Do Not Find Bugs}, ICSE}{2015}}
+  \begin{minipage}{.8\linewidth}
+    \centering
+    {\Large “Only about \hs{15\% of comments} provided by reviewers indicate a possible defect, much less a blocking defect.”}
+    \par\vspace{.5em}
+    {\small\color{gray}At least half of them are about maintainability, not bugs}
+    \par\vspace{1em}
+    \saidby{Jacek Czerwonka et al.}{Microsoft}{\textit{Code Reviews Do Not Find Bugs}, ICSE}{2015}
+  \end{minipage}}
 
 \chart
   {faros-review.jpg}
-  {With AI, teams merge twice as many pull requests, and \hs{review takes twice as long}
+  {“Developers on teams with high AI adoption complete 21\% more tasks and merge 98\% more pull requests, but PR review time increases 91\%, revealing a critical bottleneck: \hs{human approval}.”
     \par\vspace{.5em}{\small\color{gray}10,000+ developers in 1,255 teams: high vs.\ low AI adoption}}
   {\saidby{Faros AI}{engineering analytics vendor}{\textit{The AI Productivity Paradox Report}}{2025}}
 
 \chart[.6]
   {openai-layers.jpg}
-  {Humans may review pull requests, but \hs{aren’t required to}
+  {“Humans may review pull requests, but \hs{aren’t required to}.”
     \par\vspace{.5em}{\small\color{gray}A million lines in five months, none written by hand; custom linters and structural tests enforce these layers}}
   {\saidby{Ryan Lopopolo}{OpenAI}{\textit{Harness Engineering: Leveraging Codex in an Agent-First World}}{2026}}
 
@@ -394,7 +399,7 @@
 
 \chart
   {anthropic-auto-approve.jpg}
-  {The more experienced the user, the more often they \hs{auto-approve} everything
+  {“Experienced users in Claude Code \hs{auto-approve} more frequently, but interrupt more often.”
     \par\vspace{.5em}{\small\color{gray}Share of Claude Code sessions with full auto-approve, by number of prior sessions}}
   {\saidby{Anthropic}{maker of Claude Code}{\textit{Measuring AI Agent Autonomy in Practice}}{2026}}
 
@@ -413,7 +418,7 @@
 \citch{%
   \begin{minipage}{.8\linewidth}
     \centering
-    {\Large METR had to redesign its study: developers \hs{refused to work without AI}}
+    {\Large “\ldots we have observed a significant increase in developers choosing not to participate in the study because they \hs{do not wish to work without AI}\ldots”}
     \par\vspace{1em}
     {\small\color{gray}“My head’s going to explode if I try to do too much the old fashioned way because it’s like trying to get across the city walking when all of a sudden I was more used to taking an Uber.”~\textemdash{}~a~developer~from~the~study}
     \par\vspace{1em}
