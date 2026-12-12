@@ -18,7 +18,15 @@
 \newcommand\saidby[4]{%
   {\color{gray}\scriptsize #1, #2, #3, {\color{orange}#4}\par}}
 
+\newcounter{sin}
+\newcommand\boom[1]{%
+  \AddToHookNext{shipout/foreground}{%
+    \put(15.3\TPHorizModule,-2.4\TPVertModule){%
+      \makebox(0,0)[tr]{\rotatebox{-5}{\color{.}\pptBanner[red]{\LARGE #1}}}}}}
+
 \newcommand\contrast[6]{%
+  \stepcounter{sin}%
+  \boom{Sin \#\thesin/7}%
   \citch{%
     \begin{tabular}{@{}c@{\quad}c@{\quad}c@{}}
       {\huge\color{green}#1} & {\huge$\rightarrow$} & {\huge\color{red}#3} \\
