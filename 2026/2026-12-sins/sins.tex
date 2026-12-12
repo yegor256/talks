@@ -21,7 +21,7 @@
 \newcommand\contrast[6]{%
   \citch{%
     \begin{tabular}{@{}c@{\quad}c@{\quad}c@{}}
-      {\Large\color{green}#1} & {\Large$\rightarrow$} & {\Large\color{red}#3} \\
+      {\huge\color{green}#1} & {\huge$\rightarrow$} & {\huge\color{red}#3} \\
       {\small\color{gray}#2} & & {\small\color{gray}#4}
     \end{tabular}
     \par\vspace{2em}
@@ -99,13 +99,17 @@
   \pptQuote
     {larry-wall.jpg}
     {The three great \hs{virtues} of a programmer: laziness, impatience, and hubris.}
-    {\saidby{Larry Wall}{creator of Perl}{\textit{Programming Perl}}{1991}}}
+    {\saidby{Larry Wall}{creator of Perl}{\textit{Programming Perl}}{1991}}
+  \par\vspace{1em}
+  {\small\color{gray}«Три великие добродетели программиста: лень, нетерпение и~гордыня».\par}}
 
 \lnPitch{
   \pptQuote
     {herbert-simon.jpg}
     {A wealth of information creates a \hs{poverty of attention}.}
-    {\saidby{Herbert Simon}{Nobel and Turing Award laureate}{\textit{Designing Organizations for an Information-Rich World}}{1971}}}
+    {\saidby{Herbert Simon}{Nobel and Turing Award laureate}{\textit{Designing Organizations for an Information-Rich World}}{1971}}
+  \par\vspace{.5em}
+  {\small\color{gray}“Simon is widely considered to be a founder of the field of artificial intelligence” (APS~Observer, 2001). In~1965, he predicted: “\ldots machines will be capable, within twenty years, of doing any work that a man can do” (\textit{The Shape of Automation for Men and Management}, pp.~95–96).\par}}
 
 % deliberation -> hesitation (обдуманность -> нерешительность):
 % Before: we designed carefully before writing a single line, because code was expensive to write and to throw away.
@@ -228,12 +232,6 @@
     \par\vspace{.5em}{\small\color{gray}15 models, 200,000+ conversations: 39\% worse in many turns than in one}}
   {\saidby{Philippe Laban et al.}{Microsoft and Salesforce}{\textit{LLMs Get Lost in Multi-Turn Conversation}, arXiv:2505.06120}{2025}}
 
-\chart[.7]
-  {olausson-repair.jpg}
-  {“We find that when the cost of carrying out repair is taken into account, performance gains are often modest, vary a lot between subsets of the data, and are \hs{sometimes not present at all}.”
-    \par\vspace{.5em}{\small\color{gray}GPT-3.5 on APPS: the line is fresh programs, the markers are repairs}}
-  {\saidby{Theo Olausson et al.}{MIT and Microsoft}{\textit{Is Self-Repair a Silver Bullet for Code Generation?}, ICLR}{2024}}
-
 \lnPitch{
   \pptQuote
     {nicholas-carlini.jpg}
@@ -275,15 +273,6 @@
     \par\vspace{.5em}{\small\color{gray}A day has 24 hours, so several agents are always running}}
   {\saidby{Drew Johnston et al.}{OpenAI}{\textit{The Shift to Agentic AI: Evidence from Codex}, arXiv:2606.26959}{2026}}
 
-\citch{%
-  {\Large “\ldots ParallelPilot increased tickets completed per minute \hs{by 63\%}\ldots”}
-  \par\vspace{1em}
-  \pptPic{.7}{parallelpilot-throughput.jpg}
-  \par\vspace{.5em}
-  {\small\color{gray}16 developers, all running agents in parallel: with and without a supervision tool}
-  \par\vspace{1em}
-  \saidby{Tao Long et al.}{Microsoft Research}{\textit{ParallelPilot}, arXiv:2609.33113}{2026}}
-
 % curiosity -> nosiness (любознательность -> любопытство):
 % Before: we always wondered about the structure, architecture, and design of the code.
 % We aimed to know everything and become the king of knowledge.
@@ -308,16 +297,6 @@
   {“Our study finds that on average developers spend \hs{58 percent} of their time on program comprehension activities\ldots”
     \par\vspace{.5em}{\small\color{gray}78 developers, 3,148 working hours; each violin is one of seven projects}}
   {\saidby{Xin Xia et al.}{Zhejiang University and others}{\textit{Measuring Program Comprehension}, IEEE TSE}{2018}}
-
-\citch{%
-  \begin{minipage}{.8\linewidth}
-    \centering
-    {\Large “\ldots approximately \hs{15 million lines of code} were changed in approximately 250,000 files in the Google repository on a weekly basis.”}
-    \par\vspace{.5em}
-    {\small\color{gray}In 2014, by humans, in a repository of 2 billion lines}
-    \par\vspace{1em}
-    \saidby{Rachel Potvin and Josh Levenberg}{Google}{\textit{Why Google Stores Billions of Lines of Code in a Single Repository}, CACM}{2016}
-  \end{minipage}}
 
 \chart[.75]
   {shen-personas.jpg}
@@ -357,27 +336,17 @@
     \par\vspace{.5em}{\small\color{gray}2,500 code reviews, 50 programmers, 3.2 million lines of code at Cisco}}
   {\saidby{Jason Cohen}{SmartBear}{\textit{Best Kept Secrets of Peer Code Review}}{2006}}
 
-\citch{%
-  \begin{minipage}{.8\linewidth}
-    \centering
-    {\Large “Only about \hs{15\% of comments} provided by reviewers indicate a possible defect, much less a blocking defect.”}
-    \par\vspace{.5em}
-    {\small\color{gray}At least half of them are about maintainability, not bugs}
-    \par\vspace{1em}
-    \saidby{Jacek Czerwonka et al.}{Microsoft}{\textit{Code Reviews Do Not Find Bugs}, ICSE}{2015}
-  \end{minipage}}
-
 \chart
   {faros-review.jpg}
   {“Developers on teams with high AI adoption complete 21\% more tasks and merge 98\% more pull requests, but PR review time increases 91\%, revealing a critical bottleneck: \hs{human approval}.”
     \par\vspace{.5em}{\small\color{gray}10,000+ developers in 1,255 teams: high vs.\ low AI adoption}}
   {\saidby{Faros AI}{engineering analytics vendor}{\textit{The AI Productivity Paradox Report}}{2025}}
 
-\chart[.6]
-  {openai-layers.jpg}
-  {“Humans may review pull requests, but \hs{aren’t required to}.”
-    \par\vspace{.5em}{\small\color{gray}A million lines in five months, none written by hand; custom linters and structural tests enforce these layers}}
-  {\saidby{Ryan Lopopolo}{OpenAI}{\textit{Harness Engineering: Leveraging Codex in an Agent-First World}}{2026}}
+\lnPitch{
+  \pptQuote
+    {ryan-lopopolo.jpg}
+    {Humans may review pull requests, but \hs{aren’t required to}.}
+    {\saidby{Ryan Lopopolo}{OpenAI}{\textit{Harness Engineering: Leveraging Codex in an Agent-First World}}{2026}}}
 
 % ownership -> possessiveness (хозяйское отношение -> собственничество):
 % this is distrust of the actors.
