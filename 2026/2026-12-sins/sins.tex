@@ -76,29 +76,32 @@
 \newcommand*{\thesubtitle}{They were virtues yesterday, BTW}
 \newcommand*{\theauthor}{Yegor Bugayenko}
 
+\newcommand\institute{%
+  \sbox0{\begin{varwidth}[c]{24em}%
+    \raggedright
+    A.\,P.~Ershov Institute of Informatics Systems\\
+    Russian Academy of Sciences\\
+    Siberian Branch\end{varwidth}}%
+  \raisebox{-\dp0}{\includesvg[height=\dimexpr\ht0+\dp0\relax]{isi.svg}}%
+  \hspace{.5em}%
+  \usebox0}
+
 \pptLeft{%
   \begin{textblock}{8}(1,1)%
     \leavevmode\sffamily\scriptsize\color{white}%
-    \sbox0{\parbox[c]{24em}{%
-      \raggedright
-      A.\,P.~Ershov Institute of Informatics Systems\\
-      Russian Academy of Sciences\\
-      Siberian Branch}}%
-    \raisebox{-\dp0}{\includesvg[height=\dimexpr\ht0+\dp0\relax]{isi.svg}}%
-    \hspace{.5em}%
-    \usebox0%
+    \institute
   \end{textblock}%
   VeHa \quad \thedate}
 \pptRight{@yegor256}
 
 \citch{
-  \includesvg[height=4em]{isi.svg}
+  \institute
   \par\vspace{1em}
   \pptTitle{\thetitle}{\thesubtitle}
   \par
   \theauthor
   \\
-  VeHa-2026 @ IIS RAS, Novosibirsk
+  VeHa-2026 @ Novosibirsk
   \\
   \thedate
   }
