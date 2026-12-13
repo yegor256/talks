@@ -19,14 +19,18 @@
   {\color{gray}\scriptsize #1, #2, #3, {\color{orange}#4}, \href{#5}{link}\par}}
 
 \newcounter{sin}
-\newcommand\boom[1]{%
+\newcommand\boom[6]{%
   \AddToHookNext{shipout/foreground}{%
-    \put(15.3\TPHorizModule,-2.4\TPVertModule){%
-      \makebox(0,0)[tr]{\rotatebox{-5}{\color{.}\pptBanner[red]{\LARGE #1}}}}}}
+    \put(#1\TPHorizModule,#2\TPVertModule){%
+      \makebox(0,0)[#3]{\rotatebox{#4}{\color{.}\pptBanner[#5]{\LARGE #6}}}}}}
+
+\newcommand\remedy[1]{%
+  \boom{1}{-3.2}{tl}{5}{green}{Don't sin!}%
+  \lnPitch{#1}}
 
 \newcommand\contrast[6]{%
   \stepcounter{sin}%
-  \boom{Sin \#\thesin/7}%
+  \boom{15.3}{-2.4}{tr}{-5}{red}{Sin \#\thesin/7}%
   \citch{%
     \begin{tabular}{@{}c@{\quad}c@{\quad}c@{}}
       {\huge\color{green}#1} & {\huge$\rightarrow$} & {\huge\color{red}#3} \\
@@ -160,6 +164,12 @@
     \par\vspace{.5em}{\small\color{gray}The dashed line is the human baseline}}
   {\saidby{Obada Kraishan}{Texas Tech University}{\textit{Not All Agents Are Equal}, arXiv:2609.17598}{2026}{https://arxiv.org/abs/2609.17598}}
 
+\remedy{
+  \pptQuote
+    {justin-mccarthy.jpg}
+    {If you haven't spent at least \hs{\$1,000 on tokens} today per human engineer, your software factory has room for improvement.}
+    {\saidby{Justin McCarthy}{co-founder and CTO of StrongDM}{\textit{Software Factories And The Agentic Moment}}{2026}{https://factory.strongdm.ai/}}}
+
 % kindness -> indulgence (доброта -> потакание):
 % Before: when a programmer wrote something, we treated it with respect.
 % We didn't reject a pull request just because one CI job was red.
@@ -179,6 +189,12 @@
     {All models tend to do better if you \hs{threaten them}, like with physical violence.}
     {\saidby{Sergey Brin}{co-founder of Google}{All-In Podcast, Live from Miami}{2025}{https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/sergey-brin-google-co-founder-all-in-live-from-miami}}}
 
+\chart
+  {dobariya-tone.jpg}
+  {“Contrary to expectations, impolite prompts \hs{consistently outperformed} polite ones\ldots”
+    \par\vspace{.5em}{\small\color{gray}ChatGPT-4o, 50 multiple-choice questions, 10 runs}}
+  {\saidby{Om Dobariya and Akhil Kumar}{Penn State University}{\textit{Mind Your Tone}, arXiv:2510.04950}{2025}{https://arxiv.org/abs/2510.04950}}
+
 \lnPitch{
   \pptQuote
     {sam-altman.jpg}
@@ -187,16 +203,11 @@
   \par\vspace{1.5em}
   {\small\color{gray}He was answering: “I wonder how much money OpenAI has lost in electricity costs from people saying ‘please’ and ‘thank you’ to their models.”\par}}
 
-\chart
-  {dobariya-tone.jpg}
-  {“Contrary to expectations, impolite prompts \hs{consistently outperformed} polite ones\ldots”
-    \par\vspace{.5em}{\small\color{gray}ChatGPT-4o, 50 multiple-choice questions, 10 runs}}
-  {\saidby{Om Dobariya and Akhil Kumar}{Penn State University}{\textit{Mind Your Tone}, arXiv:2510.04950}{2025}{https://arxiv.org/abs/2510.04950}}
-
-\chart
-  {huang-sentiment.jpg}
-  {“In contrast to the quality issues, our emotions analysis reveals that reviewers tend to express more neutral or \hs{positive emotions} towards AI-generated contributions than human ones.”}
-  {\saidby{Haoming Huang et al.}{Institute of Science Tokyo and others}{\textit{More Code, Less Reuse}, MSR}{2026}{https://arxiv.org/abs/2601.21276}}
+\remedy{
+  \pptQuote
+    {steve-jobs.jpg}
+    {I don't think I run roughshod over people, but if something sucks, \hs{I tell people to their face}. It's my job to be honest.}
+    {\saidby{Steve Jobs}{co-founder of Apple}{to Walter Isaacson, \textit{Steve Jobs}}{2011}{https://en.wikipedia.org/wiki/Steve_Jobs_(book)}}}
 
 % patience -> stubbornness (терпение -> упрямство), merged with thrift (бережливость):
 % Before: we spent hours debugging to find the root cause of a problem.
@@ -239,6 +250,12 @@
     {Over nearly \hs{2,000} Claude Code sessions and \$20,000 in API costs, the agent team produced a 100,000-line compiler that can build Linux 6.9 on x86, ARM, and RISC-V.}
     {\saidby{Nicholas Carlini}{researcher at Anthropic}{\textit{Building a C Compiler with a Team of Parallel Claudes}}{2026}{https://www.anthropic.com/engineering/building-c-compiler}}}
 
+\remedy{
+  \pptQuote
+    {chad-fowler.jpg}
+    {If \hs{deleting your codebase} feels terrifying, your evaluations are insufficient.}
+    {\saidby{Chad Fowler}{former CTO of Wunderlist}{\textit{Evaluations Are the Real Codebase}}{2025}{https://chadfowler.com/regenerative-software/3mb526js42k26/}}}
+
 % focus -> monotasking (сосредоточенность -> однозадачность):
 % Before: we worked on one task at a time, deep in the flow, without distractions.
 % Now: it's a sin, because the job is to run many agents in parallel, and staying focused on one of them leaves the others idle.
@@ -273,6 +290,12 @@
   {“Because overlapping turns are summed, a user’s cumulative runtime during a day \hs{can exceed 24 hours}.”
     \par\vspace{.5em}{\small\color{gray}A day has 24 hours, so several agents are always running}}
   {\saidby{Drew Johnston et al.}{OpenAI}{\textit{The Shift to Agentic AI: Evidence from Codex}, arXiv:2606.26959}{2026}{https://arxiv.org/abs/2606.26959}}
+
+\remedy{
+  \pptQuote
+    {robert-heinlein.jpg}
+    {A human being should be able to change a diaper, plan an invasion, butcher a hog, conn a ship, design a building, write a sonnet, balance accounts, build a wall, set a bone, comfort the dying, take orders, give orders, cooperate, act alone, solve equations, analyze a new problem, pitch manure, program a computer, cook a tasty meal, fight efficiently, die gallantly. \hs{Specialization is for insects.}}
+    {\saidby{Robert A.\ Heinlein}{science fiction writer}{\textit{Time Enough for Love}}{1973}{https://en.wikipedia.org/wiki/Time_Enough_for_Love}}}
 
 % curiosity -> nosiness (любознательность -> любопытство):
 % Before: we always wondered about the structure, architecture, and design of the code.
@@ -317,6 +340,12 @@
     {These days I don’t read much code anymore. I watch the stream and sometimes look at key parts, but I gotta be honest - most code I don’t read. I do know where which components are and how things are structured and how the overall system is designed, and \hs{that’s usually all that’s needed}.}
     {\saidby{Peter Steinberger}{creator of OpenClaw}{\textit{Shipping at Inference-Speed}}{2025}{https://steipete.me/posts/2025/shipping-at-inference-speed}}}
 
+\remedy{
+  \pptQuote
+    {albert-einstein.jpg}
+    {\hs{Imagination is more important than knowledge}. Knowledge is limited. Imagination encircles the world.}
+    {\saidby{Albert Einstein}{Nobel laureate in physics}{interview by George Sylvester Viereck, \textit{The Saturday Evening Post}}{1929}{https://quoteinvestigator.com/2013/01/01/einstein-imagination/}}}
+
 % prudence -> paranoia (осторожность -> паранойя), merged with suspicion (недоверчивость, подозрительность) and meticulousness (дотошность):
 % this is distrust of the code.
 % Before: changing code, especially production-critical code, had to be done with care, so we didn't break things.
@@ -354,6 +383,12 @@
     {ryan-lopopolo.jpg}
     {Humans may review pull requests, but \hs{aren’t required to}.}
     {\saidby{Ryan Lopopolo}{OpenAI}{\textit{Harness Engineering: Leveraging Codex in an Agent-First World}}{2026}{https://openai.com/index/harness-engineering/}}}
+
+\remedy{
+  \pptQuote
+    {george-patton.jpg}
+    {Never tell people \emph{how} to do things. Tell them \emph{what} to do, and they will \hs{surprise you} with their ingenuity.}
+    {\saidby{George S.\ Patton}{U.S.\ Army general}{\textit{War As I Knew It}}{1947}{https://en.wikiquote.org/wiki/George_S._Patton}}}
 
 % ownership -> possessiveness (хозяйское отношение -> собственничество):
 % this is distrust of the actors.
@@ -396,6 +431,12 @@
   {“\ldots{}the prime determinant of token demand: \hs{agents}, rather than people, became the new power-users\ldots”
     \par\vspace{.5em}{\small\color{gray}OpenRouter: weekly tokens by API key activity type, 2026}}
   {\saidby{Moses Sternstein}{Andreessen Horowitz}{\textit{Charts of the Week: Agents Take Cache}}{2026}{https://www.a16z.news/p/charts-of-the-week-agents-take-cache}}
+
+\remedy{
+  \pptQuote
+    {lao-tzu.jpg}
+    {(The Tao) produces (all things) and nourishes them; it produces them and \hs{does not claim} them as its own; it does all, and yet does not boast of it; it presides over all, and yet does not control them.}
+    {\saidby{Lao Tzu}{Chinese philosopher}{\textit{Tao Te Ching}, ch.~10, translated by James Legge}{VI~century~BC}{https://www.gutenberg.org/ebooks/216}}}
 
 \citch{%
   \begin{minipage}{.8\linewidth}
