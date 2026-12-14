@@ -12,6 +12,9 @@
 
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
+\newcommand\saidby[5]{%
+  {\color{grey}\scriptsize #1, #2, #3, {\color{orange}#4}, \href{#5}{link}\par}}
+
 \graphicspath{{../../faces/}}
 
 \newcounter{boom}
@@ -39,7 +42,7 @@
 \newcommand*{\thesubtitle}{How to get faster and remain sane}
 \newcommand*{\theauthor}{Yegor Bugayenko}
 
-\pptLeft{Sber \quad \thedate}
+\pptLeft{\thedate}
 \pptRight{@yegor256}
 
 \citch{
@@ -51,6 +54,16 @@
   \\
   \thedate
   }
+
+\citch{%
+  \begin{minipage}{.8\linewidth}
+    \centering
+    {\Large “\ldots we have observed a significant increase in developers choosing not to participate in the study because they \hs{do not wish to work without AI}\ldots”}
+    \par\vspace{1em}
+    {\small\color{grey}“My head’s going to explode if I try to do too much the old fashioned way because it’s like trying to get across the city walking when all of a sudden I was more used to taking an Uber.”~\textemdash{}~a~developer~from~the~study}
+    \par\vspace{1em}
+    \saidby{Joel Becker et al.}{METR}{\textit{We Are Changing Our Developer Productivity Experiment Design}}{Feb~2026}{https://metr.org/blog/2026-02-24-uplift-update/}
+  \end{minipage}}
 
 \citch{
   \includegraphics[width=0.75\linewidth]{table5.jpg}
