@@ -107,7 +107,18 @@
     \institute
   \end{textblock}%
   VeHa-2026 \quad \thedate}
-\pptRight{@yegor256}
+\pptRight{%
+  \begin{textblock}{4}[0.5,1](8,15)%
+    \centering\color{grey}\normalsize\ttfamily
+    \foreach \n in {1,...,7}{%
+      \ifnum\n=1\else\hspace{.5em}\fi
+      \ifnum\n=\value{sin}%
+        {\setlength\fboxsep{2pt}\colorbox{grey}{\color{\thepagecolor}\n}}%
+      \else
+        \n
+      \fi}
+  \end{textblock}%
+  @yegor256}
 
 \citch{
   \institute
@@ -120,7 +131,7 @@
   \\
   \thedate
   \par
-  {\small\color{gray}Disclosure: The entire slide deck is made by Claude Code Opus 5.5.}
+  {\scriptsize\color{gray}Disclosure: The entire slide deck was made by Claude Code Opus 5.5.}
   }
 
 \lnPitch{
@@ -380,7 +391,7 @@
     {\saidby{Eric S.\ Raymond}{open-source advocate}{\textit{The Cathedral and the Bazaar}}{1999}{https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar}}}
   {\pptQuote
     {andrej-karpathy.jpg}
-    {I ‘Accept All’ always, \hs{I don't read the diffs} anymore.}
+    {I ‘Accept All’ always, I \hs{don't read} the diffs anymore.}
     {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{2025}{https://x.com/karpathy/status/1886192184808149383}}}
 
 \chart[.8]
@@ -398,7 +409,7 @@
 \lnPitch{
   \pptQuote
     {ryan-lopopolo.jpg}
-    {Humans may review pull requests, but \hs{aren’t required to}.}
+    {Humans may review pull requests, but \hs{aren’t required} to.}
     {\saidby{Ryan Lopopolo}{OpenAI}{\textit{Harness Engineering: Leveraging Codex in an Agent-First World}}{2026}{https://openai.com/index/harness-engineering/}}}
 
 \remedy{
@@ -417,9 +428,9 @@
   {Ownership}{Хозяйское отношение}
   {Possessiveness}{Собственничество}
   {\pptQuote
-    {werner-vogels.jpg}
-    {You build it, \hs{you run it}.}
-    {\saidby{Werner Vogels}{CTO of Amazon}{ACM Queue, vol.~4, no.~4}{2006}{https://queue.acm.org/detail.cfm?id=1142065}}}
+    {andy-hunt.jpg}
+    {We want to see \hs{pride of ownership}. ‘I wrote this, and I stand behind my work.’}
+    {\saidby{Andrew Hunt and David Thomas}{Agile Manifesto signatories}{\textit{The Pragmatic Programmer}}{1999}{https://openlibrary.org/isbn/020161622X}}}
   {\pptQuote
     {jensen-huang.jpg}
     {It is our job to create computing technology such that \hs{nobody has to program}.}
