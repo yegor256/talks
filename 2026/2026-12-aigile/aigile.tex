@@ -8,7 +8,7 @@
 \usepackage{../../lecture-notes/notes}
 \usepackage{svg}
 \usepackage{tikz}
-  \usetikzlibrary{shadows}
+  \usetikzlibrary{shadows,calc}
 
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
@@ -168,7 +168,14 @@
   {https://addyosmani.com/blog/orchestration-tax/}
 
 \citch{
-  \pptPic{.5}{rita.jpg}
+  \begin{tikzpicture}
+    \node[inner sep=0] (pic) {\pptPic{.5}{rita.jpg}};
+    \begin{scope}[shift={(pic.south west)}, x={($(pic.south east)-(pic.south west)$)}, y={($(pic.north west)-(pic.south west)$)}]
+      \draw[yellow, line width=6pt, line cap=round, opacity=.75, blend mode=multiply, rotate around={-5:(.442,.513)}]
+        plot[smooth, variable=\t, samples=60, domain=110:480]
+        ({.442+.095*(1-.0003*(\t-110))*(1+.04*sin(3*\t))*cos(\t)}, {.513+.27*(1-.0003*(\t-110))*(1+.05*sin(2*\t+40))*sin(\t)});
+    \end{scope}
+  \end{tikzpicture}
   \par
   \lnSaidBy{Rita Mulcahy}{RMC Publications}{\textit{PMP Exam Prep}, 5th~edition, page~287}{2005}{https://en.wikipedia.org/wiki/Rita_Mulcahy}
   }
