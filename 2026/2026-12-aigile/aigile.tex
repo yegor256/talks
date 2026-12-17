@@ -12,9 +12,6 @@
 
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
-\newcommand\saidby[5]{%
-  {\color{grey}\scriptsize #1, #2, #3, {\color{orange}#4}, \href{#5}{link}\par}}
-
 \graphicspath{{../../faces/}}
 
 \newcounter{boom}
@@ -31,7 +28,7 @@
     \boom{#1}
     \pptQuote{#2.jpg}{#3}{#4}
     \par
-    \saidby{#4}{#5}{\textit{#6}}{#7}{#8}}}
+    \lnSaidBy{#4}{#5}{\textit{#6}}{#7}{#8}}}
 
 \RemoveFromHook{enddocument}[notes]
 
@@ -58,7 +55,7 @@
 \citch{
   \pptPic{.5}{rup.jpg}
   \par
-  \saidby{Philippe Kruchten}{Addison-Wesley}{\textit{The Rational Unified Process: An Introduction}}{1998}{https://en.wikipedia.org/wiki/Rational_unified_process}
+  \lnSaidBy{Philippe Kruchten}{Addison-Wesley}{\textit{The Rational Unified Process: An Introduction}}{1998}{https://en.wikipedia.org/wiki/Rational_unified_process}
   }
 
 \citch{%
@@ -68,13 +65,13 @@
     \par\vspace{1em}
     {\small\color{grey}“My head’s going to explode if I try to do too much the old fashioned way because it’s like trying to get across the city walking when all of a sudden I was more used to taking an Uber.”~\textemdash{}~a~developer~from~the~study}
     \par\vspace{1em}
-    \saidby{Joel Becker et al.}{METR}{\textit{We Are Changing Our Developer Productivity Experiment Design}}{Feb~2026}{https://metr.org/blog/2026-02-24-uplift-update/}
+    \lnSaidBy{Joel Becker et al.}{METR}{\textit{We Are Changing Our Developer Productivity Experiment Design}}{Feb~2026}{https://metr.org/blog/2026-02-24-uplift-update/}
   \end{minipage}}
 
 \citch{
   \includegraphics[width=0.75\linewidth]{table5.jpg}
   \par
-  \saidby{Romain Robbes et al.}{arXiv:2601.18341}{\textit{Agentic Much? Adoption of Coding Agents on GitHub}}{Jan~2026}{https://arxiv.org/abs/2601.18341}
+  \lnSaidBy{Romain Robbes et al.}{arXiv:2601.18341}{\textit{Agentic Much? Adoption of Coding Agents on GitHub}}{Jan~2026}{https://arxiv.org/abs/2601.18341}
   }
 
 \opinion
@@ -143,7 +140,7 @@
 \citch{
   \pptPic{.5}{rita.jpg}
   \par
-  \saidby{Rita Mulcahy}{RMC Publications}{\textit{PMP Exam Prep}, 5th~edition, page~287}{2005}{https://en.wikipedia.org/wiki/Rita_Mulcahy}
+  \lnSaidBy{Rita Mulcahy}{RMC Publications}{\textit{PMP Exam Prep}, 5th~edition, page~287}{2005}{https://en.wikipedia.org/wiki/Rita_Mulcahy}
   }
 
 \citch{

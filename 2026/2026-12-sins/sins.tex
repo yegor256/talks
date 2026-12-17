@@ -15,9 +15,6 @@
 
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
 
-\newcommand\saidby[5]{%
-  {\color{grey}\scriptsize #1, #2, #3, {\color{orange}#4}, \href{#5}{link}\par}}
-
 \newcounter{sin}
 \newcommand\boom[6]{%
   \AddToHookNext{shipout/foreground}{%
@@ -128,7 +125,7 @@
   \pptQuote
     {larry-wall.jpg}
     {The three great \hs{virtues} of a programmer: laziness, impatience, and hubris.}
-    {\saidby{Larry Wall}{creator of Perl}{\textit{Programming Perl}}{1991}{https://en.wikipedia.org/wiki/Programming_Perl}}
+    {\lnSaidBy{Larry Wall}{creator of Perl}{\textit{Programming Perl}}{1991}{https://en.wikipedia.org/wiki/Programming_Perl}}
   \par\vspace{1em}
   {\small\color{grey}«Три великие добродетели программиста: лень, нетерпение и~гордыня».\par}}
 
@@ -144,38 +141,38 @@
   {\pptQuote
     {linus-torvalds.jpg}
     {Talk is cheap. \hs{Show me the code}.}
-    {\saidby{Linus Torvalds}{creator of Linux}{Linux kernel mailing list}{Aug~2000}{https://lkml.iu.edu/hypermail/linux/kernel/0008.3/0272.html}}}
+    {\lnSaidBy{Linus Torvalds}{creator of Linux}{Linux kernel mailing list}{Aug~2000}{https://lkml.iu.edu/hypermail/linux/kernel/0008.3/0272.html}}}
   {\pptQuote
     {simon-willison.jpg}
     {Writing code is \hs{cheap now}.}
-    {\saidby{Simon Willison}{co-creator of Django}{\textit{Agentic Engineering Patterns}}{2026}{https://simonwillison.net/guides/agentic-engineering-patterns/code-is-cheap/}}}
+    {\lnSaidBy{Simon Willison}{co-creator of Django}{\textit{Agentic Engineering Patterns}}{2026}{https://simonwillison.net/guides/agentic-engineering-patterns/code-is-cheap/}}}
 
 \chart
   {greptile-output.jpg}
   {“Over the same twelve months, lines changed per developer \hs{grew 3.5x}, from 6,032 to 20,972.”}
-  {\saidby{Greptile}{maker of an AI code reviewer}{\textit{The State of AI Coding: Q2 2026}, Chart~1.2}{Jul~2026}{https://www.greptile.com/reports/state-of-ai-coding}}
+  {\lnSaidBy{Greptile}{maker of an AI code reviewer}{\textit{The State of AI Coding: Q2 2026}, Chart~1.2}{Jul~2026}{https://www.greptile.com/reports/state-of-ai-coding}}
 
 \chart[.8]
   {a16z-llmflation.jpg}
   {“The cost of LLM inference has dropped by a factor of \hs{1,000 in 3 years}.”}
-  {\saidby{Guido Appenzeller}{partner at Andreessen Horowitz}{\textit{Welcome to LLMflation}}{Nov~2024}{https://a16z.com/llmflation-llm-inference-cost/}}
+  {\lnSaidBy{Guido Appenzeller}{partner at Andreessen Horowitz}{\textit{Welcome to LLMflation}}{Nov~2024}{https://a16z.com/llmflation-llm-inference-cost/}}
 
 \chart
   {metr-time-horizon.jpg}
   {Every four months, agents finish tasks \hs{twice as long}}
-  {\saidby{METR}{AI evaluation nonprofit}{\textit{Measuring AI Ability to Complete Long Software Tasks}}{Sep~2026}{https://metr.org/time-horizons/}}
+  {\lnSaidBy{METR}{AI evaluation nonprofit}{\textit{Measuring AI Ability to Complete Long Software Tasks}}{Sep~2026}{https://metr.org/time-horizons/}}
 
 \chart
   {kraishan-reverts.jpg}
   {“Codex PRs were reverted at about half the human rate, Devin PRs at about 1.3 times it, and the other three agents were \hs{statistically indistinguishable} from humans.”
     \par\vspace{.5em}{\small\color{grey}The dashed line is the human baseline}}
-  {\saidby{Obada Kraishan}{Texas Tech University}{\textit{Not All Agents Are Equal}, arXiv:2609.17598}{Sep~2026}{https://arxiv.org/abs/2609.17598}}
+  {\lnSaidBy{Obada Kraishan}{Texas Tech University}{\textit{Not All Agents Are Equal}, arXiv:2609.17598}{Sep~2026}{https://arxiv.org/abs/2609.17598}}
 
 \lnPitch{
   \pptQuote
     {justin-mccarthy.jpg}
     {If you haven't spent at least \hs{\$1,000 on tokens} today per human engineer, your software factory has room for improvement.}
-    {\saidby{Justin McCarthy}{co-founder and CTO of StrongDM}{\textit{Software Factories And The Agentic Moment}}{Feb~2026}{https://factory.strongdm.ai/}}
+    {\lnSaidBy{Justin McCarthy}{co-founder and CTO of StrongDM}{\textit{Software Factories And The Agentic Moment}}{Feb~2026}{https://factory.strongdm.ai/}}
   \par\vspace{1em}
   {\small\color{grey}In 2018, I said to a programmer stuck on a pull request: “Forget the quality, just finish it any way possible” (\href{https://www.yegor256.com/2018/03/06/speed-vs-quality.html}{\textit{Don't Aim for Quality, Aim for Speed}}).\par}}
 
@@ -193,23 +190,23 @@
   {\pptQuote
     {gerald-weinberg.jpg}
     {Critique code instead of people — \hs{be kind to the coder}, not to the code.}
-    {\saidby{Gerald Weinberg}{pioneer of software psychology}{\textit{Ten Commandments of Egoless Programming}, after his book}{1971}{https://en.wikipedia.org/wiki/Egoless_programming}}}
+    {\lnSaidBy{Gerald Weinberg}{pioneer of software psychology}{\textit{Ten Commandments of Egoless Programming}, after his book}{1971}{https://en.wikipedia.org/wiki/Egoless_programming}}}
   {\pptQuote
     {sergey-brin.jpg}
     {All models tend to do better if you \hs{threaten them}, like with physical violence.}
-    {\saidby{Sergey Brin}{co-founder of Google}{All-In Podcast, Live from Miami}{May~2025}{https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/sergey-brin-google-co-founder-all-in-live-from-miami}}}
+    {\lnSaidBy{Sergey Brin}{co-founder of Google}{All-In Podcast, Live from Miami}{May~2025}{https://podscripts.co/podcasts/all-in-with-chamath-jason-sacks-friedberg/sergey-brin-google-co-founder-all-in-live-from-miami}}}
 
 \chart
   {dobariya-tone.jpg}
   {“Contrary to expectations, impolite prompts \hs{consistently outperformed} polite ones\ldots”
     \par\vspace{.5em}{\small\color{grey}ChatGPT-4o, 50 multiple-choice questions, 10 runs}}
-  {\saidby{Om Dobariya and Akhil Kumar}{Penn State University}{\textit{Mind Your Tone}, arXiv:2510.04950}{Oct~2025}{https://arxiv.org/abs/2510.04950}}
+  {\lnSaidBy{Om Dobariya and Akhil Kumar}{Penn State University}{\textit{Mind Your Tone}, arXiv:2510.04950}{Oct~2025}{https://arxiv.org/abs/2510.04950}}
 
 \lnPitch{
   \pptQuote
     {sam-altman.jpg}
     {Tens of millions of dollars \hs{well spent} — you never know.}
-    {\saidby{Sam Altman}{CEO of OpenAI}{Tweet \#1912646035979239430}{Apr~2025}{https://x.com/sama/status/1912646035979239430}}
+    {\lnSaidBy{Sam Altman}{CEO of OpenAI}{Tweet \#1912646035979239430}{Apr~2025}{https://x.com/sama/status/1912646035979239430}}
   \par\vspace{1.5em}
   {\small\color{grey}He was answering: “I wonder how much money OpenAI has lost in electricity costs from people saying ‘please’ and ‘thank you’ to their models.”\par}}
 
@@ -217,7 +214,7 @@
   \pptQuote
     {steve-jobs.jpg}
     {I don't think I run roughshod over people, but if something sucks, \hs{I tell people to their face}. It's my job to be honest.}
-    {\saidby{Steve Jobs}{co-founder of Apple}{to Walter Isaacson, \textit{Steve Jobs}}{2011}{https://en.wikipedia.org/wiki/Steve_Jobs_(book)}}
+    {\lnSaidBy{Steve Jobs}{co-founder of Apple}{to Walter Isaacson, \textit{Steve Jobs}}{2011}{https://en.wikipedia.org/wiki/Steve_Jobs_(book)}}
   \par\vspace{1em}
   {\small\color{grey}In 2015, I wrote: “My usual answer is, ‘This is not a school; nobody is going to teach you here!’ I realize this sounds rather harsh\ldots” (\href{https://www.yegor256.com/2015/02/16/it-is-not-a-school.html}{\textit{It's Not a School!}}).\par}}
 
@@ -234,40 +231,40 @@
   {\pptQuote
     {joel-spolsky.jpg}
     {They did it by making the single worst strategic mistake that any software company can make: they decided to \hs{rewrite the code} from scratch.}
-    {\saidby{Joel Spolsky}{co-founder of Stack Overflow}{\textit{Things You Should Never Do, Part I}}{Apr~2000}{https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/}}}
+    {\lnSaidBy{Joel Spolsky}{co-founder of Stack Overflow}{\textit{Things You Should Never Do, Part I}}{Apr~2000}{https://www.joelonsoftware.com/2000/04/06/things-you-should-never-do-part-i/}}}
   {\pptQuote
     {andrej-karpathy.jpg}
     {Sometimes the LLMs can't fix a bug so I just work around it or ask for \hs{random changes} until it goes away.}
-    {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{Feb~2025}{https://x.com/karpathy/status/1886192184808149383}}}
+    {\lnSaidBy{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{Feb~2025}{https://x.com/karpathy/status/1886192184808149383}}}
 
 \chart
   {adnan-decay.jpg}
   {“\ldots most models lose 60-80\% of their debugging capability \hs{within just 2-3 attempts}\ldots”
     \par\vspace{.5em}{\small\color{grey}GPT-4 on HumanEval: effectiveness of each next attempt, \%}}
-  {\saidby{Muntasir Adnan and Carlos Kuhn}{University of Canberra}{\textit{The Debugging Decay Index}, arXiv:2506.18403}{Jun~2025}{https://arxiv.org/abs/2506.18403}}
+  {\lnSaidBy{Muntasir Adnan and Carlos Kuhn}{University of Canberra}{\textit{The Debugging Decay Index}, arXiv:2506.18403}{Jun~2025}{https://arxiv.org/abs/2506.18403}}
 
 \chart[.5]
   {laban-lost.jpg}
   {“\ldots when LLMs take a wrong turn in a conversation, they get lost and \hs{do not recover}.”
     \par\vspace{.5em}{\small\color{grey}15 models, 200,000+ conversations: 39\% worse in many turns than in one}}
-  {\saidby{Philippe Laban et al.}{Microsoft and Salesforce}{\textit{LLMs Get Lost in Multi-Turn Conversation}, arXiv:2505.06120}{May~2025}{https://arxiv.org/abs/2505.06120}}
+  {\lnSaidBy{Philippe Laban et al.}{Microsoft and Salesforce}{\textit{LLMs Get Lost in Multi-Turn Conversation}, arXiv:2505.06120}{May~2025}{https://arxiv.org/abs/2505.06120}}
 
 \chart[.7]
   {brown-monkeys.jpg}
   {“When we apply \hs{repeated} sampling to SWE-bench Lite, the fraction of issues solved with DeepSeek-Coder-V2-Instruct increases from 15.9\% with one sample to 56\% with 250 samples\ldots”}
-  {\saidby{Bradley Brown et al.}{Stanford, Oxford, and Google DeepMind}{\textit{Large Language Monkeys}, arXiv:2407.21787}{Jul~2024}{https://arxiv.org/abs/2407.21787}}
+  {\lnSaidBy{Bradley Brown et al.}{Stanford, Oxford, and Google DeepMind}{\textit{Large Language Monkeys}, arXiv:2407.21787}{Jul~2024}{https://arxiv.org/abs/2407.21787}}
 
 \lnPitch{
   \pptQuote
     {nicholas-carlini.jpg}
     {Over nearly \hs{2,000} Claude Code sessions and \$20,000 in API costs, the agent team produced a 100,000-line compiler that can build Linux 6.9 on x86, ARM, and RISC-V.}
-    {\saidby{Nicholas Carlini}{researcher at Anthropic}{\textit{Building a C Compiler with a Team of Parallel Claudes}}{Feb~2026}{https://www.anthropic.com/engineering/building-c-compiler}}}
+    {\lnSaidBy{Nicholas Carlini}{researcher at Anthropic}{\textit{Building a C Compiler with a Team of Parallel Claudes}}{Feb~2026}{https://www.anthropic.com/engineering/building-c-compiler}}}
 
 \lnPitch{
   \pptQuote
     {chad-fowler.jpg}
     {If \hs{deleting your codebase} feels terrifying, your evaluations are insufficient.}
-    {\saidby{Chad Fowler}{former CTO of Wunderlist}{\textit{Evaluations Are the Real Codebase}}{Dec~2025}{https://chadfowler.com/regenerative-software/3mb526js42k26/}}}
+    {\lnSaidBy{Chad Fowler}{former CTO of Wunderlist}{\textit{Evaluations Are the Real Codebase}}{Dec~2025}{https://chadfowler.com/regenerative-software/3mb526js42k26/}}}
 
 % focus -> monotasking (сосредоточенность -> однозадачность):
 % Before: we worked on one task at a time, deep in the flow, without distractions.
@@ -281,35 +278,35 @@
   {\pptQuote
     {cal-newport.jpg}
     {The ability to perform deep work is becoming increasingly rare at exactly the same time it is becoming \hs{increasingly valuable} in our economy.}
-    {\saidby{Cal Newport}{computer science professor at Georgetown}{\textit{Deep Work}}{2016}{https://en.wikipedia.org/wiki/Deep_Work}}}
+    {\lnSaidBy{Cal Newport}{computer science professor at Georgetown}{\textit{Deep Work}}{2016}{https://en.wikipedia.org/wiki/Deep_Work}}}
   {\pptQuote
     {boris-cherny.jpg}
     {I run \hs{5 Claudes in parallel} in my terminal.}
-    {\saidby{Boris Cherny}{creator of Claude Code}{Tweet \#2007179832300581177}{Jan~2026}{https://x.com/bcherny/status/2007179832300581177}}}
+    {\lnSaidBy{Boris Cherny}{creator of Claude Code}{Tweet \#2007179832300581177}{Jan~2026}{https://x.com/bcherny/status/2007179832300581177}}}
 
 \chart
   {anthropic-agent-hours.jpg}
   {“By August interactive AI agent hours outnumbered employees’ \hs{six to one}.”
     \par\vspace{.5em}{\small\color{grey}“An army of Claudes, with every one asking for my attention”}}
-  {\saidby{Nathan Wilmers et al.}{Anthropic}{\textit{How Employment Is Changing at Anthropic}}{Oct~2026}{https://www.anthropic.com/news/employment-at-anthropic}}
+  {\lnSaidBy{Nathan Wilmers et al.}{Anthropic}{\textit{How Employment Is Changing at Anthropic}}{Oct~2026}{https://www.anthropic.com/news/employment-at-anthropic}}
 
 \chart
   {openai-concurrency.jpg}
   {“Among OpenAI users, however, workflows have become \hs{far more parallelized}.”
     \par\vspace{.5em}{\small\color{grey}Peak number of agents running at once, one week of June}}
-  {\saidby{Drew Johnston et al.}{OpenAI}{\textit{The Shift to Agentic AI: Evidence from Codex}, arXiv:2606.26959}{Jun~2026}{https://arxiv.org/abs/2606.26959}}
+  {\lnSaidBy{Drew Johnston et al.}{OpenAI}{\textit{The Shift to Agentic AI: Evidence from Codex}, arXiv:2606.26959}{Jun~2026}{https://arxiv.org/abs/2606.26959}}
 
 \lnPitch{
   \pptQuote
     {robert-heinlein.jpg}
     {A human being should be able to change a diaper, plan an invasion, butcher a hog, conn a ship, design a building, write a sonnet, balance accounts, build a wall, set a bone, comfort the dying, take orders, give orders, cooperate, act alone, solve equations, analyze a new problem, pitch manure, program a computer, cook a tasty meal, fight efficiently, die gallantly. \hs{Specialization is for insects.}}
-    {\saidby{Robert A.\ Heinlein}{science fiction writer}{\textit{Time Enough for Love}}{1973}{https://en.wikipedia.org/wiki/Time_Enough_for_Love}}}
+    {\lnSaidBy{Robert A.\ Heinlein}{science fiction writer}{\textit{Time Enough for Love}}{1973}{https://en.wikipedia.org/wiki/Time_Enough_for_Love}}}
 
 \lnPitch{
   \pptQuote
     {herbert-simon.jpg}
     {A wealth of information creates a \hs{poverty of attention}.}
-    {\saidby{Herbert Simon}{Nobel and Turing Award laureate}{\textit{Designing Organizations for an Information-Rich World}}{1971}{https://en.wikipedia.org/wiki/Attention_economy}}
+    {\lnSaidBy{Herbert Simon}{Nobel and Turing Award laureate}{\textit{Designing Organizations for an Information-Rich World}}{1971}{https://en.wikipedia.org/wiki/Attention_economy}}
   \par\vspace{.5em}
   {\small\color{grey}“Simon is widely considered to be a founder of the field of artificial intelligence” (APS~Observer, 2001). In~1965, he predicted: “\ldots machines will be capable, within twenty years, of doing any work that a man can do” (\textit{The Shape of Automation for Men and Management}, pp.~95–96).\par}}
 
@@ -327,41 +324,41 @@
   {\pptQuote
     {harold-abelson.jpg}
     {Programs must be written \hs{for people to read}, and only incidentally for machines to execute.}
-    {\saidby{Harold Abelson and Gerald Sussman}{MIT professors}{\textit{Structure and Interpretation of Computer Programs}}{1985}{https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs}}}
+    {\lnSaidBy{Harold Abelson and Gerald Sussman}{MIT professors}{\textit{Structure and Interpretation of Computer Programs}}{1985}{https://en.wikipedia.org/wiki/Structure_and_Interpretation_of_Computer_Programs}}}
   {\pptQuote
     {robert-martin.jpg}
     {The code itself I leave to the AI. Humans are slow at code. To get productivity we humans need to \hs{disengage from code} and manage from a higher level.}
-    {\saidby{Robert C.\ Martin}{author of \textit{Clean Code}}{Tweet \#2044114698451476492}{Apr~2026}{https://x.com/unclebobmartin/status/2044114698451476492}}}
+    {\lnSaidBy{Robert C.\ Martin}{author of \textit{Clean Code}}{Tweet \#2044114698451476492}{Apr~2026}{https://x.com/unclebobmartin/status/2044114698451476492}}}
 
 \chart[.65]
   {xia-comprehension.jpg}
   {“Our study finds that on average developers spend \hs{58 percent} of their time on program comprehension activities\ldots”
     \par\vspace{.5em}{\small\color{grey}78 developers, 3,148 working hours; each violin is one of seven projects}}
-  {\saidby{Xin Xia et al.}{Zhejiang University and others}{\textit{Measuring Program Comprehension}, IEEE TSE}{Oct~2018}{https://xin-xia.github.io/publication/TSE17.pdf}}
+  {\lnSaidBy{Xin Xia et al.}{Zhejiang University and others}{\textit{Measuring Program Comprehension}, IEEE TSE}{Oct~2018}{https://xin-xia.github.io/publication/TSE17.pdf}}
 
 \chart
   {shen-quiz.jpg}
   {“Participants who fully delegated coding tasks showed some productivity improvements, but \hs{at the cost of learning} the library.”
     \par\vspace{.5em}{\small\color{grey}52 programmers learning a new Python library, with and without AI}}
-  {\saidby{Judy Hanwen Shen and Alex Tamkin}{Anthropic}{\textit{How AI Impacts Skill Formation}, arXiv:2601.20245}{Jan~2026}{https://arxiv.org/abs/2601.20245}}
+  {\lnSaidBy{Judy Hanwen Shen and Alex Tamkin}{Anthropic}{\textit{How AI Impacts Skill Formation}, arXiv:2601.20245}{Jan~2026}{https://arxiv.org/abs/2601.20245}}
 
 \chart
   {balepur-understanding.jpg}
   {“Relative to chatbots, agents initially help users complete the task but largely harm \hs{comprehension}.”
     \par\vspace{.5em}{\small\color{grey}54 students: the agent writes the code vs.\ the user writes it with a chatbot}}
-  {\saidby{Nishant Balepur et al.}{University of Maryland and others}{\textit{(Im)Paired Programming}, arXiv:2607.26375}{Jul~2026}{https://arxiv.org/abs/2607.26375}}
+  {\lnSaidBy{Nishant Balepur et al.}{University of Maryland and others}{\textit{(Im)Paired Programming}, arXiv:2607.26375}{Jul~2026}{https://arxiv.org/abs/2607.26375}}
 
 \lnPitch{
   \pptQuote
     {peter-steinberger.jpg}
     {These days I \hs{don’t read} much code anymore. I watch the stream and sometimes look at key parts, but I gotta be honest - most code I don’t read. I do know where which components are and how things are structured and how the overall system is designed, and that’s usually all that’s needed.}
-    {\saidby{Peter Steinberger}{creator of OpenClaw}{\textit{Shipping at Inference-Speed}}{2025}{https://steipete.me/posts/2025/shipping-at-inference-speed}}}
+    {\lnSaidBy{Peter Steinberger}{creator of OpenClaw}{\textit{Shipping at Inference-Speed}}{2025}{https://steipete.me/posts/2025/shipping-at-inference-speed}}}
 
 \lnPitch{
   \pptQuote
     {albert-einstein.jpg}
     {\hs{Imagination} is more important than knowledge. Knowledge is limited. Imagination encircles the world.}
-    {\saidby{Albert Einstein}{Nobel laureate in physics}{interview by George Sylvester Viereck, \textit{The Saturday Evening Post}}{Oct~1929}{https://quoteinvestigator.com/2013/01/01/einstein-imagination/}}}
+    {\lnSaidBy{Albert Einstein}{Nobel laureate in physics}{interview by George Sylvester Viereck, \textit{The Saturday Evening Post}}{Oct~1929}{https://quoteinvestigator.com/2013/01/01/einstein-imagination/}}}
 
 % prudence -> paranoia (осторожность -> паранойя), merged with suspicion (недоверчивость, подозрительность) and meticulousness (дотошность):
 % this is distrust of the code.
@@ -378,35 +375,35 @@
   {\pptQuote
     {eric-raymond.jpg}
     {Given \hs{enough eyeballs}, all bugs are shallow.}
-    {\saidby{Eric S.\ Raymond}{open-source advocate}{\textit{The Cathedral and the Bazaar}}{1999}{https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar}}}
+    {\lnSaidBy{Eric S.\ Raymond}{open-source advocate}{\textit{The Cathedral and the Bazaar}}{1999}{https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar}}}
   {\pptQuote
     {andrej-karpathy.jpg}
     {I ‘Accept All’ always, I \hs{don't read} the diffs anymore.}
-    {\saidby{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{Feb~2025}{https://x.com/karpathy/status/1886192184808149383}}}
+    {\lnSaidBy{Andrej Karpathy}{co-founder of OpenAI}{Tweet \#1886192184808149383}{Feb~2025}{https://x.com/karpathy/status/1886192184808149383}}}
 
 \chart
   {faros-review.jpg}
   {“Developers on teams with high AI adoption complete 21\% more tasks and merge 98\% more pull requests, but PR review time increases 91\%, revealing a critical bottleneck: \hs{human approval}.”
     \par\vspace{.5em}{\small\color{grey}10,000+ developers in 1,255 teams: high vs.\ low AI adoption}}
-  {\saidby{Faros AI}{engineering analytics vendor}{\textit{The AI Productivity Paradox Report}}{Jul~2025}{https://www.faros.ai/blog/ai-productivity-paradox-report-2025}}
+  {\lnSaidBy{Faros AI}{engineering analytics vendor}{\textit{The AI Productivity Paradox Report}}{Jul~2025}{https://www.faros.ai/blog/ai-productivity-paradox-report-2025}}
 
 \chart
   {anthropic-auto-approve.jpg}
   {“Experienced users in Claude Code \hs{auto-approve} more frequently, but interrupt more often.”
     \par\vspace{.5em}{\small\color{grey}Share of Claude Code sessions with full auto-approve, by number of prior sessions}}
-  {\saidby{Anthropic}{maker of Claude Code}{\textit{Measuring AI Agent Autonomy in Practice}}{Feb~2026}{https://www.anthropic.com/research/measuring-agent-autonomy}}
+  {\lnSaidBy{Anthropic}{maker of Claude Code}{\textit{Measuring AI Agent Autonomy in Practice}}{Feb~2026}{https://www.anthropic.com/research/measuring-agent-autonomy}}
 
 \lnPitch{
   \pptQuote
     {ryan-lopopolo.jpg}
     {Humans may review pull requests, but \hs{aren’t required} to.}
-    {\saidby{Ryan Lopopolo}{OpenAI}{\textit{Harness Engineering: Leveraging Codex in an Agent-First World}}{Feb~2026}{https://openai.com/index/harness-engineering/}}}
+    {\lnSaidBy{Ryan Lopopolo}{OpenAI}{\textit{Harness Engineering: Leveraging Codex in an Agent-First World}}{Feb~2026}{https://openai.com/index/harness-engineering/}}}
 
 \lnPitch{
   \pptQuote
     {george-patton.jpg}
     {Never tell people \emph{how} to do things. Tell them \hs{\emph{what}} to do, and they will surprise you with their ingenuity.}
-    {\saidby{George S.\ Patton}{U.S.\ Army general}{\textit{War As I Knew It}}{1947}{https://en.wikiquote.org/wiki/George_S._Patton}}}
+    {\lnSaidBy{George S.\ Patton}{U.S.\ Army general}{\textit{War As I Knew It}}{1947}{https://en.wikiquote.org/wiki/George_S._Patton}}}
 
 % ownership -> possessiveness (хозяйское отношение -> собственничество):
 % this is distrust of the actors.
@@ -421,29 +418,29 @@
   {\pptQuote
     {andy-hunt.jpg}
     {We want to see \hs{pride of ownership}. ‘I wrote this, and I stand behind my work.’}
-    {\saidby{Andrew Hunt and David Thomas}{Agile Manifesto signatories}{\textit{The Pragmatic Programmer}}{1999}{https://openlibrary.org/isbn/020161622X}}}
+    {\lnSaidBy{Andrew Hunt and David Thomas}{Agile Manifesto signatories}{\textit{The Pragmatic Programmer}}{1999}{https://openlibrary.org/isbn/020161622X}}}
   {\pptQuote
     {jensen-huang.jpg}
     {It is our job to create computing technology such that \hs{nobody has to program}.}
-    {\saidby{Jensen Huang}{CEO of NVIDIA}{World Governments Summit, Dubai}{Feb~2024}{https://blogs.nvidia.com/blog/world-governments-summit/}}}
+    {\lnSaidBy{Jensen Huang}{CEO of NVIDIA}{World Governments Summit, Dubai}{Feb~2024}{https://blogs.nvidia.com/blog/world-governments-summit/}}}
 
 \lnPitch{
   \pptQuote
     {andy-jassy.jpg}
     {We estimate this has saved us the equivalent of 4,500 developer-years of work (yes, that number is crazy but, real)\ldots{} And, our developers shipped 79\% of the auto-generated code reviews \hs{without any additional changes}.}
-    {\saidby{Andy Jassy}{CEO of Amazon}{on upgrading to Java~17 with Amazon~Q, LinkedIn post}{Aug~2024}{https://www.linkedin.com/posts/andy-jassy-8b1615_one-of-the-most-tedious-but-critical-tasks-activity-7232374162185461760-AdSz/}}}
+    {\lnSaidBy{Andy Jassy}{CEO of Amazon}{on upgrading to Java~17 with Amazon~Q, LinkedIn post}{Aug~2024}{https://www.linkedin.com/posts/andy-jassy-8b1615_one-of-the-most-tedious-but-critical-tasks-activity-7232374162185461760-AdSz/}}}
 
 \lnPitch{
   \pptQuote
     {sundar-pichai.jpg}
     {Today, \hs{75\% of all new code} at Google is now AI-generated and approved by engineers, up from 50\% last fall. We’re now shifting to truly agentic workflows. Our engineers are orchestrating fully autonomous digital task forces, firing off agents and accomplishing incredible things.}
-    {\saidby{Sundar Pichai}{CEO of Google}{\textit{Cloud Next ’26: Momentum and Innovation at Google Scale}}{Apr~2026}{https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/}}}
+    {\lnSaidBy{Sundar Pichai}{CEO of Google}{\textit{Cloud Next ’26: Momentum and Innovation at Google Scale}}{Apr~2026}{https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/cloud-next-2026-sundar-pichai/}}}
 
 \lnPitch{
   \pptQuote
     {lao-tzu.jpg}
     {(The Tao) produces (all things) and nourishes them; it produces them and \hs{does not claim} them as its own; it does all, and yet does not boast of it; it presides over all, and yet does not control them.}
-    {\saidby{Lao Tzu}{Chinese philosopher}{\textit{Tao Te Ching}, ch.~10, translated by James Legge}{VI~century~BC}{https://www.gutenberg.org/ebooks/216}}}
+    {\lnSaidBy{Lao Tzu}{Chinese philosopher}{\textit{Tao Te Ching}, ch.~10, translated by James Legge}{VI~century~BC}{https://www.gutenberg.org/ebooks/216}}}
 
 \citch{
   \qrcode[height=12em]{https://t.me/yegor256news}
