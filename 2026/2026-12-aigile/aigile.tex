@@ -26,12 +26,12 @@
     \put(3\TPHorizModule,-3\TPVertModule){%
       \makebox(0,0)[tl]{\rotatebox{5}{\color{.}\pptBanner[green]{\LARGE #1. #2}}}}}}
 
-\newcommand\opinion[5]{
+\newcommand\opinion[8]{
   \lnPitch{
     \boom{#1}
     \pptQuote{#2.jpg}{#3}{#4}
     \par
-    {\color{gray}\scriptsize\url{#5}}}}
+    \saidby{#4}{#5}{\textit{#6}}{#7}{#8}}}
 
 \RemoveFromHook{enddocument}[notes]
 
@@ -68,10 +68,7 @@
 \citch{
   \includegraphics[width=0.75\linewidth]{table5.jpg}
   \par
-  {\color{gray}\scriptsize
-    Romain Robbes et al.,
-    \href{https://arxiv.org/abs/2601.18341}{Agentic Much? Adoption of Coding Agents on GitHub},
-    arXiv:2601.18341, Jan~2026}
+  \saidby{Romain Robbes et al.}{arXiv:2601.18341}{\textit{Agentic Much? Adoption of Coding Agents on GitHub}}{Jan~2026}{https://arxiv.org/abs/2601.18341}
   }
 
 \opinion
@@ -79,13 +76,19 @@
   {knuth}
   {I shall not be able to look at any error reports submitted after 25 November, 2026.}
   {Donald Knuth}
+  {Stanford}
+  {Moratorium}
+  {2026}
   {https://www-cs-faculty.stanford.edu/~knuth/moratorium.html}
 
 \opinion
   {Code is cheap}
   {pike}
   {I will not review agentic code.}
-  {Rob Pike, 11 Nov 2026}
+  {Rob Pike}
+  {Go code review}
+  {encoding/gob: handle nil interfaces when discarding values}
+  {11~Nov~2026}
   {https://go-review.googlesource.com/c/go/+/861463}
 
 \opinion
@@ -93,9 +96,10 @@
   {kim}
   {Why review 10 KLOC of AI-generated unit tests, if you can ask question
     in natural language and audit concise PBT summaries with statistical confidence?}
-  {Miryung Kim, 31 Jul 2026
-    \newline
-    PLDI Keynote}
+  {Miryung Kim}
+  {PLDI keynote}
+  {Happiness U-Curve}
+  {31~Jul~2026}
   {https://www.youtube.com/watch?v=T6sKjikHmts}
 
 \opinion
@@ -103,11 +107,10 @@
   {venturi}
   {I used to install first and write only when no package fit.
     Now I write first for anything that fits in a paragraph.}
-  {Gabriele Venturi
-    \newline
-    17 Oct 2026
-    \newline
-    Reinventing the wheel is cheap now}
+  {Gabriele Venturi}
+  {blog}
+  {Reinventing the wheel is cheap now}
+  {17~Oct~2026}
   {https://gabrieleventuri.eu/blog/reinvent-the-wheel}
 
 \opinion
@@ -115,11 +118,10 @@
   {hagemann}
   {Ninety-nine agents stop being responsible for the build ---
     one agent becomes responsible for nothing else.}
-  {Stephan Hagemann
-    \newline
-    1 Oct 2026
-    \newline
-    We’ve overloaded CI}
+  {Stephan Hagemann}
+  {blog}
+  {We’ve overloaded CI}
+  {1~Oct~2026}
   {https://stephanhagemann.com/posts/2026-10-01-14-05-00-weve-overloaded-ci/}
 
 \citch{
