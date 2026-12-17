@@ -18,17 +18,19 @@
 \newcommand\boom[1]{%
   \stepcounter{boom}%
   \expandafter\boomat\expandafter{\theboom}{#1}}
-\newcommand\boomat[2]{%
+\newcommand\boomat[2]{\banner{green}{#1. #2}}
+\newcommand\alarm[1]{\banner{red}{#1}}
+\newcommand\banner[2]{%
   \AddToHookNext{shipout/foreground}{%
     \put(3\TPHorizModule,-3\TPVertModule){%
-      \makebox(0,0)[tl]{\rotatebox{5}{\color{.}\pptBanner[green]{\LARGE #1. #2}}}}}}
+      \makebox(0,0)[tl]{\rotatebox{5}{\color{.}\pptBanner[#1]{\LARGE #2}}}}}}
 
-\newcommand\opinion[8]{
+\newcommand\opinion[9][\boom]{
   \lnPitch{
-    \boom{#1}
-    \pptQuote{#2.jpg}{#3}{#4}
+    #1{#2}
+    \pptQuote{#3.jpg}{#4}{#5}
     \par
-    \lnSaidBy{#4}{#5}{\textit{#6}}{#7}{#8}}}
+    \lnSaidBy{#5}{#6}{\textit{#7}}{#8}{#9}}}
 
 \RemoveFromHook{enddocument}[notes]
 
@@ -155,10 +157,10 @@
   {3~Jun~2026}
   {https://moderncto.io/marty-cagan-2026/}
 
-\opinion
+\opinion[\alarm]
   {Attention is expensive}
   {osmani}
-  {So you have to treat your \hs{attention} as the scarce serial resource it is.}
+  {So you have to treat your \hs{attention} as the scarce \hs{serial} resource it is.}
   {Addy Osmani}
   {blog}
   {The Orchestration Tax}
