@@ -11,6 +11,9 @@
   \usetikzlibrary{shadows,calc}
 
 \newcommand\citch[1]{\plush{\pptPunch{#1}}}
+\newcommand\instrument[2]{%
+  \includegraphics[height=6em,width=\linewidth,keepaspectratio]{#1}\par
+  \parbox{\linewidth}{\centering\scriptsize #2}\par\bigskip}
 
 \graphicspath{{../../faces/}}
 
@@ -181,9 +184,139 @@
   }
 
 \lnQuote
-  {yegor-bugayenko}
-  {While agents write code, we control \hs{quality}: not of the code, but of the process. We collect metrics, spot patterns and anomalies, and choose corrective and preventive actions. This is what deserves our \hs{attention}, not code, reviews, tests, or CI.}
-  {}
+  {w-edwards-deming}
+  {Quality comes not from \hs{inspection}, but from improvement of the production \hs{process}.}
+  {deming1986out}
+
+\plush{
+  \begin{pptWideOne}
+  \scriptsize
+  \linespread{.8}\selectfont
+  \setlength{\parskip}{0pt}
+  \raggedright
+  \begin{multicols}{4}
+    Lines added per hour\par
+    Lines deleted per hour\par
+    Files touched per task\par
+    Average method length\par
+    Cyclomatic complexity growth\par
+    Duplicated blocks introduced\par
+    New dependencies per week\par
+    Dead code removed\par
+    TODO markers left behind\par
+    Suppressed linter warnings\par
+    Average class size\par
+    Public methods added\par
+    Renamed versus new files\par
+    Comment density change\par
+    Tests added per task\par
+    Tests deleted per task\par
+    Line coverage delta\par
+    Branch coverage delta\par
+    Mutation score\par
+    Flaky tests detected\par
+    Tests skipped or disabled\par
+    Average test runtime\par
+    Assertions per test\par
+    Mocks per test\par
+    Tests failing on first run\par
+    Tests rewritten to pass\par
+    Test-to-code ratio\par
+    Snapshot updates per week\par
+    Time to first green test\par
+    Pull requests opened per day\par
+    Average pull request size\par
+    Time to first review\par
+    Review comments per PR\par
+    Comments closed unchanged\par
+    Approvals without comments\par
+    PRs merged without review\par
+    PRs abandoned\par
+    Revision rounds per PR\par
+    Reviewer agents disagreeing\par
+    Requested changes ignored\par
+    Self-approved PRs\par
+    PRs reverted after merge\par
+    Review time per 100 lines\par
+    Builds per day\par
+    Build success rate\par
+    Average build duration\par
+    Queue wait time\par
+    Red builds on master\par
+    Time to fix a red build\par
+    Retried jobs\par
+    Cache hit ratio\par
+    CI minutes per task\par
+    Static analysis violations\par
+    Security alerts raised\par
+    Linter rules disabled\par
+    Pipeline config changes\par
+    Builds cancelled\par
+    Releases per week\par
+    Lead time to release\par
+    Rollbacks per release\par
+    Hotfixes per month\par
+    Failed deployments\par
+    Change failure rate\par
+    Mean time to recovery\par
+    Breaking changes shipped\par
+    Release notes length\par
+    Unreleased commits on master\par
+    Days since last release\par
+    Version tags skipped\par
+    Issues opened by agents\par
+    Issues closed per day\par
+    Issues reopened\par
+    Average issue age\par
+    Issues without acceptance criteria\par
+    Spec edits per task\par
+    Requirements changed mid-task\par
+    Puzzles left in code\par
+    Duplicate issues filed\par
+    Questions asked to humans\par
+    Questions left unanswered\par
+    Documentation pages updated\par
+    README drift from code\par
+    Architecture decisions recorded\par
+    Tokens spent per task\par
+    Dollars spent per merged PR\par
+    Tasks completed per agent\par
+    Tasks abandoned by agents\par
+    Average task duration\par
+    Idle agent hours\par
+    Agent restarts\par
+    Context window overflows\par
+    Tool calls per task\par
+    Failed tool calls\par
+    Permission prompts denied\par
+    Commands blocked by sandbox\par
+    Hallucinated APIs caught\par
+    Agents editing the same file\par
+    Merge conflicts between agents\par
+    Human interventions per task\par
+    Prompts rewritten by humans\par
+  \end{multicols}
+  \par
+  \textcolor{gray}{\textit{Disclosure: I asked Claude Code Opus~5.5 to make up this list.}}
+  \end{pptWideOne}
+  }
+
+\plush{
+  \begin{pptWideOne}
+  \setlength{\parskip}{0pt}
+  \centering
+  \begin{multicols}{3}
+    \instrument{qc-control.jpg}{\textbf{Control chart}: is the process stable, or did something unusual happen?}
+    \instrument{qc-histogram.jpg}{\textbf{Histogram}: how are the values distributed?}
+    \instrument{qc-pareto.jpg}{\textbf{Pareto chart}: which few causes produce most of the defects?}
+    \instrument{qc-scatter.jpg}{\textbf{Scatter diagram}: do two variables move together?}
+    \instrument{qc-fishbone.jpg}{\textbf{Cause-and-effect diagram}: what may be behind this defect?}
+    \instrument{qc-check.jpg}{\textbf{Check sheet}: how often does each defect occur, and where?}
+  \end{multicols}
+  \par
+  \textcolor{gray}{\tiny Images by DanielPenfield, Wikimedia Commons, CC~BY-SA~3.0}
+  \end{pptWideOne}
+  }
 
 \citch{
   \qrcode[height=12em]{https://t.me/yegor256news}
